@@ -180,7 +180,7 @@ def station():
     b=header('01 / INSIDE THE LAB','The Research Station.','From an experiment to something people can use.')
     b+=path('M22 160H1178V465Q940 445 790 470T22 470Z',PINE,LINE)
     b+=r(46,180,669,249,NAVY,8,LINE)+t(66,211,'thisul@north-pole:~$',17,MINT,True,True)
-    for i,s in enumerate(['IT undergraduate based in Sri Lanka.','Machine learning, full-stack & mobile apps.','Exploring advanced NLP and React Native.','Open to AI/ML collaboration.']):b+=t(66,252+i*36,s,21,SNOW)
+    for i,s in enumerate(['IT undergraduate based in Sri Lanka.','Primary focus: AI/ML and Python.','Exploring LLMs, RAG and agentic AI.','Also building web and mobile apps.']):b+=t(66,252+i*36,s,21,SNOW)
     b+=t(66,407,'> experiment → API → interface _',18,GOLD,False,True)
     b+='<g class="cursor">'+r(421,393,9,17,MINT)+'</g>'
     b+=r(755,180,394,175,NAVY,42,LINE)+path('M768 245Q880 198 1135 250','none','url(#aurora)',42,'aurora')

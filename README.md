@@ -16,9 +16,15 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/characters/aside-pip-day.svg" /><img align="right" src="./assets/characters/aside-pip.svg" width="150" alt="PIP types Python and sips hot chocolate beside a snowy tree." /></picture>
 
-I'm **Thisul Herath**, an **IT undergraduate in Sri Lanka**, working across **machine learning, full-stack development, and mobile apps**. I started with **Java** and found my curiosity in **Python**. Now I connect the pieces: a dataset worth questioning, a model worth testing, and an interface that makes the result useful.
-
-**Exploring:** advanced NLP, AI/ML projects, and React Native. **Open to:** AI/ML collaborations and building useful software.
+> ### Building intelligence. Bringing ideas to life.
+>
+> I'm **Thisul Herath**, an **IT undergraduate in Sri Lanka with a primary interest in AI and machine learning**. I'm especially interested in **large language models (LLMs), retrieval-augmented generation (RAG), and agentic AI workflows**—exploring how models can work with knowledge, tools, and multi-step tasks to solve practical problems.
+>
+> I build with **Python** and learn through hands-on experimentation. My **full-stack web and mobile development skills** help me bring AI ideas into usable applications, connecting models and APIs to interfaces people can interact with. My foundations in **Java** support that broader software engineering work.
+>
+> **Primary focus:** AI/ML · LLMs · RAG · Agentic AI.<br />
+> **Also building:** full-stack web and mobile applications.<br />
+> **Open to:** AI/ML collaborations and practical intelligent applications.
 
 <br clear="all" />
 
