@@ -3,6 +3,7 @@ from pathlib import Path
 from html import escape
 from random import Random
 import re
+from textwrap import wrap as wrap_words
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'assets' / 'christmas'
@@ -285,8 +286,50 @@ def side_scenes():
     write('aside-patrol',220,'ORBIT sends a signal while RUDY carries a Christmas gift',b,folder='characters',width=300,background=False)
 
 
+def profile_ui():
+    """A responsive illustrated biography; prose remains available in Markdown."""
+    paragraphs=[
+        "I'm Thisul Herath, an IT undergraduate in Sri Lanka with a primary interest in AI and machine learning.",
+        "I'm especially interested in large language models (LLMs), retrieval-augmented generation (RAG), and agentic AI workflows: exploring how models can work with knowledge, tools, and multi-step tasks to solve practical problems.",
+        "I build with Python and learn through hands-on experimentation. My full-stack web and mobile development skills help me bring AI ideas into usable applications. My foundations in Java support that broader software engineering work."]
+    for mobile in [False,True]:
+        w,h=(600,1040) if mobile else (1200,650)
+        b=r(1,1,w-2,h-2,'url(#sky)',20,LINE)
+        b+=path(f'M{w-230} 0Q{w-80} 100 {w} 30','none','url(#aurora)',80,'aurora')
+        for x in range(24,w,32):
+            for y in range(24,h,32):b+=circ(x,y,.7,LINE)
+        # Inset glass-like text surface and gold upper rule.
+        b+=r(20,20,w-40,h-40,NAVY,16,LINE)+path(f'M42 21H{w-42}','none',GOLD,3)
+        b+=circ(44,49,4,MINT,'lights')+t(58,55,'RESEARCHER PROFILE / THISUL HERATH',13,MINT,True,True)
+        b+=t(40,108,'Building intelligence.',32 if mobile else 35,GOLD,True)
+        b+=t(40,149,'Bringing ideas to life.',32 if mobile else 35,SNOW,True)
+        y=199
+        for index,para in enumerate(paragraphs):
+            for row in wrap_words(para, width=40 if mobile else 65):
+                b+=t(40,y,row,23 if mobile else 21,SNOW,index==0)
+                y+=31 if mobile else 30
+            y+=16
+        # The active signal travels between knowledge, language and tools.
+        if not mobile:
+            b+=path('M875 238L1045 291L900 352Z','none',MINT,2,'signal')
+            for x,cy,label in [(875,238,'KNOWLEDGE'),(1045,291,'LLM'),(900,352,'TOOLS')]:
+                b+=circ(x,cy,25,PINE)+circ(x,cy,5,MINT,'lights')+t(x-37,cy+48,label,12,MUTED,True,True)
+            b+=pip(1012,489,1.7)+path('M870 536Q988 515 1147 535','none',LINE,2)
+        else:
+            b+=path('M83 801H323','none',MINT,2,'signal')
+            for x,label in [(83,'KNOWLEDGE'),(203,'LLM'),(323,'TOOLS')]:
+                b+=circ(x,801,19,PINE)+circ(x,801,4,MINT,'lights')+t(x-33,840,label,11,MUTED,True,True)
+            b+=pip(486,844,1.15)
+        bottom=h-112
+        b+=path(f'M40 {bottom-18}H{w-40}','none',LINE)
+        b+=t(40,bottom+12,'AI/ML  /  LLMs  /  RAG  /  AGENTIC AI',17 if mobile else 20,MINT,True,True)
+        b+=t(40,bottom+45,'Also building: full-stack web & mobile apps.',17 if mobile else 20,SNOW)
+        b+=t(40,bottom+76,'Open to AI/ML collaborations.',17 if mobile else 20,GOLD)
+        write('profile-mobile' if mobile else 'profile',h,'Thisul Herath — AI/ML, LLMs, RAG and agentic AI',b,desc='AI/ML is my primary interest. LLMs, RAG and agentic AI workflows; Python experimentation, supported by full-stack and mobile development. Full selectable biography follows the image.',width=w,background=False)
+
+
 def generate():
-    hero();station();workshop();equipment();expedition();contact();characters();side_scenes()
+    hero();station();workshop();equipment();expedition();contact();characters();side_scenes();profile_ui()
 
 
 if __name__=='__main__':generate()

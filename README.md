@@ -14,7 +14,15 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/christmas/station-day.svg" /><img src="./assets/christmas/station.svg" width="100%" alt="A warm terminal laboratory with PIP at a desk, a Christmas tree and a snowy aurora window." /></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/characters/aside-pip-day.svg" /><img align="right" src="./assets/characters/aside-pip.svg" width="150" alt="PIP types Python and sips hot chocolate beside a snowy tree." /></picture>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="./assets/christmas/profile-mobile-day.svg" />
+  <source media="(max-width: 600px)" srcset="./assets/christmas/profile-mobile.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/christmas/profile-day.svg" />
+  <img src="./assets/christmas/profile.svg" width="100%" alt="Thisul Herath — IT undergraduate in Sri Lanka focused on AI/ML, LLMs, RAG and agentic AI. An animated research profile with glowing connections and PIP coding. Web and mobile development support my AI work." />
+</picture>
+
+<details>
+<summary><strong>Read my full introduction · selectable text</strong></summary>
 
 ## Building intelligence. Bringing ideas to life.
 
@@ -29,7 +37,7 @@ I build with **Python** and learn through hands-on experimentation. My **full-st
 **Also building: full-stack web and mobile applications.**<br />
 **Open to: AI/ML collaborations and practical intelligent applications.**
 
-<br clear="all" />
+</details>
 
 ## Santa's Project Workshop
 
