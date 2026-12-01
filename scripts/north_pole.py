@@ -54,13 +54,14 @@ CSS = '''
 '''
 
 
-def write(name,h,title,body,desc='',folder='christmas'):
+def write(name,h,title,body,desc='',folder='christmas',width=1200,background=True):
     dest=ROOT/'assets'/folder
     dest.mkdir(parents=True,exist_ok=True)
     defs=f'''<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="{NAVY}"/><stop offset="1" stop-color="#142E40"/></linearGradient>
     <linearGradient id="aurora"><stop stop-color="{MINT}" stop-opacity="0"/><stop offset=".5" stop-color="{MINT}" stop-opacity=".45"/><stop offset="1" stop-color="#A8A2EC" stop-opacity="0"/></linearGradient>
-    <clipPath id="frame"><rect width="1200" height="{h}" rx="20"/></clipPath></defs>'''
-    svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{h}" viewBox="0 0 1200 {h}" role="img" aria-labelledby="title desc"><title id="title">{escape(title)}</title><desc id="desc">{escape(desc or title)}</desc>{defs}<style>{CSS}</style><g clip-path="url(#frame)">{r(0,0,1200,h,"url(#sky)")}{body}</g></svg>'
+    <clipPath id="frame"><rect width="{width}" height="{h}" rx="20"/></clipPath></defs>'''
+    bg=r(0,0,width,h,'url(#sky)') if background else ''
+    svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{h}" viewBox="0 0 {width} {h}" role="img" aria-labelledby="title desc"><title id="title">{escape(title)}</title><desc id="desc">{escape(desc or title)}</desc>{defs}<style>{CSS}</style><g clip-path="url(#frame)">{bg}{body}</g></svg>'
     light={NAVY:'#E4F1F8',INK:'#F5FAFC',PINE:'#D8E9DF',MINT:'#126957',GOLD:'#83551C',SNOW:'#183A4C',MUTED:'#406072',LINE:'#9CBBCB','#142E40':'#CEE2ED','#1E3D50':'#B9D3DF','#493B39':'#E5D7C6'}
     day=re.sub(r'#[0-9A-Fa-f]{6}',lambda m:light.get(m.group().upper(),m.group()),svg)
     # Literal whites belong to snow, fur and pixel highlights in both appearances.
@@ -266,8 +267,26 @@ def characters():
     write('crew',310,'Meet PIP, NOVA, BYTE, ORBIT and RUDY',b)
 
 
+def side_scenes():
+    """Transparent, compact companions that float beside real Markdown text."""
+    base=path('M16 189Q85 174 159 186T284 184L284 197Q160 209 16 199Z','#D8EAF2','none')
+    b=tree(239,163,.4)+pip(103,152,1.3)
+    b+=path('M165 76Q181 57 210 67M170 92Q196 72 219 87','none',MINT,2,'signal')
+    b+=base+wrap(42,42,1,circ(0,0,2,GOLD)+path('M0-8V8M-8 0H8','none',GOLD,1),'stars')
+    write('aside-pip',220,'PIP types Python and sips hot chocolate in the snow',b,folder='characters',width=300,background=False)
+    b=r(65,76,135,79,PINE,8,LINE)+t(80,103,'> debug()',14,MINT,False,True)
+    b+='<g class="msg-a">'+t(80,128,'tests passed',12,GOLD,False,True)+'</g><g class="msg-b">'+t(80,128,'bug spotted',12,GOLD,False,True)+'</g>'
+    b+=path('M132 155V169M103 169H161','none',LINE,3)+byte_cat(147,171,1.1)+base
+    b+=circ(226,60,3,MINT,'lights')+circ(246,79,2,GOLD,'stars')
+    write('aside-byte',220,'BYTE naps beside a tiny animated debugging terminal',b,folder='characters',width=300,background=False)
+    b=orbit_robot(79,105,1)+rudy(196,162,.9)+tree(253,158,.32)
+    b+=path('M101 54Q137 34 164 57M107 72Q138 56 157 74','none',MINT,2,'signal')
+    b+=base+circ(196,33,2,GOLD,'stars')+circ(222,44,3,MINT,'lights')
+    write('aside-patrol',220,'ORBIT sends a signal while RUDY carries a Christmas gift',b,folder='characters',width=300,background=False)
+
+
 def generate():
-    hero();station();workshop();equipment();expedition();contact();characters()
+    hero();station();workshop();equipment();expedition();contact();characters();side_scenes()
 
 
 if __name__=='__main__':generate()

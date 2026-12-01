@@ -14,9 +14,13 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/christmas/station-day.svg" /><img src="./assets/christmas/station.svg" width="100%" alt="A warm terminal laboratory with PIP at a desk, a Christmas tree and a snowy aurora window." /></picture>
 
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/characters/aside-pip-day.svg" /><img align="right" src="./assets/characters/aside-pip.svg" width="150" alt="PIP types Python and sips hot chocolate beside a snowy tree." /></picture>
+
 I'm **Thisul Herath**, an **IT undergraduate in Sri Lanka**, working across **machine learning, full-stack development, and mobile apps**. I started with **Java** and found my curiosity in **Python**. Now I connect the pieces: a dataset worth questioning, a model worth testing, and an interface that makes the result useful.
 
 **Exploring:** advanced NLP, AI/ML projects, and React Native. **Open to:** AI/ML collaborations and building useful software.
+
+<br clear="all" />
 
 ## Santa's Project Workshop
 
@@ -52,6 +56,8 @@ Connecting surplus food with people nearby. A team project for Sri Lankan busine
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/christmas/equipment-day.svg" /><img src="./assets/christmas/equipment.svg" width="100%" alt="Four readable tool categories, animated scan lines, BYTE the sleeping debugging cat and ORBIT inspecting equipment." /></picture>
 
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/characters/aside-byte-day.svg" /><img align="right" src="./assets/characters/aside-byte.svg" width="150" alt="BYTE stretches beside a blinking debugging terminal." /></picture>
+
 **Data & AI:** Python, R, SQL, scikit-learn, TensorFlow, PyTorch, Keras, Pandas, NumPy, Jupyter, OpenCV, Matplotlib.
 
 **Web & mobile:** JavaScript, TypeScript, Java, C++, React, React Native, Node.js, Express, Spring Boot, HTML, CSS.
@@ -59,6 +65,8 @@ Connecting surplus food with people nearby. A team project for Sri Lankan busine
 **Databases & infrastructure:** MongoDB, PostgreSQL, MySQL, Supabase, Docker, Ubuntu.
 
 **Developer tools:** Git, GitHub Actions, Postman.
+
+<br clear="all" />
 
 ## The Snowy Expedition
 
@@ -72,11 +80,15 @@ Java foundations → Python and machine learning → Web and mobile development 
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/stats/contribution-village-day.svg" /><img src="./assets/stats/contribution-village.svg" width="100%" alt="A gift collection trail preserving real daily GitHub contribution counts. Each gift is one day, colour follows GitHub intensity. Sunday is at the top." /></picture>
 
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/characters/aside-patrol-day.svg" /><img align="right" src="./assets/characters/aside-patrol.svg" width="150" alt="ORBIT transmits a gently animated signal while RUDY patrols with a gift." /></picture>
+
 Activity uses the public [GitHub calendar](https://github.com/ThisulHerath). The language chart counts original public repositories by primary language; it is not a percentage of code.
 
 <!-- telemetry:start -->
 **29 public repositories · 4 stars on original public repos · 9 followers · 437 contributions in the displayed calendar.** Snapshot: 2026-12-01 18:22 UTC.
 <!-- telemetry:end -->
+
+<br clear="all" />
 
 <details>
 <summary>The original contribution snake · still on patrol</summary>
