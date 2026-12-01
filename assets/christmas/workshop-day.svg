@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="155" viewBox="0 0 1200 155" role="img" aria-labelledby="title desc"><title id="title">Santa&#x27;s Project Workshop</title><desc id="desc">Santa&#x27;s Project Workshop</desc><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#E4F1F8"/><stop offset="1" stop-color="#CEE2ED"/></linearGradient>
+    <linearGradient id="aurora"><stop stop-color="#126957" stop-opacity="0"/><stop offset=".5" stop-color="#126957" stop-opacity=".45"/><stop offset="1" stop-color="#A8A2EC" stop-opacity="0"/></linearGradient>
+    <clipPath id="frame"><rect width="1200" height="155" rx="20"/></clipPath></defs><style>
+ .float{animation:float 7s ease-in-out infinite}.blink{animation:blink 7.7s infinite;transform-box:fill-box;transform-origin:center}
+ .lights{animation:glow 4.7s ease-in-out infinite}.aurora{animation:aurora 16s ease-in-out infinite alternate}
+ .aurora2{animation-delay:-7s}.snow{animation:fall linear infinite}.stars{animation:glow 6.3s ease-in-out infinite}
+ .sleigh{animation:fly 32s linear infinite}.orbit{animation:orbit 52s linear infinite;transform-origin:840px 180px}
+ .tail{animation:wag 4.3s ease-in-out infinite;transform-box:fill-box;transform-origin:left bottom}
+ .peek{animation:peek 13s ease-in-out infinite}.typing{animation:type 1.3s ease-in-out infinite alternate}
+ .steam{animation:steam 4s ease-out infinite}.scan{animation:scan 6s ease-in-out infinite alternate}
+ .walk{animation:walk 20s ease-in-out infinite}.snooze{animation:sleep 12s ease-in-out infinite}
+ .msg-a{animation:message 12s infinite}.msg-b{animation:message 12s -6s infinite;opacity:0}
+ .signal{stroke-dasharray:5 10;animation:signal 5s linear infinite}.cursor{animation:glow 2s infinite}
+ @keyframes float{50%{transform:translateY(-7px)}}@keyframes blink{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.1)}}
+ @keyframes glow{50%{opacity:.35}}@keyframes aurora{to{transform:translate(12px,22px);opacity:.6}}
+ @keyframes fall{to{transform:translate(12px,var(--fall))}}@keyframes fly{0%,72%{transform:translateX(-340px);opacity:0}74%{opacity:1}97%{opacity:1}100%{transform:translateX(1220px);opacity:0}}
+ @keyframes orbit{to{transform:rotate(360deg)}}@keyframes wag{50%{transform:rotate(-15deg)}}
+ @keyframes peek{0%,20%,70%,100%{transform:translateY(0)}35%,55%{transform:translateY(19px)}}
+ @keyframes type{to{transform:translateY(3px)}}@keyframes steam{0%{opacity:0;transform:translateY(0)}30%{opacity:.6}100%{opacity:0;transform:translateY(-20px)}}
+ @keyframes scan{to{transform:translateY(38px)}}@keyframes walk{0%,100%{transform:translateX(0)}50%{transform:translateX(32px)}65%{transform:translate(32px,-9px)}70%{transform:translate(32px,7px)}80%{transform:translate(32px,0)}}
+ @keyframes sleep{0%,65%,100%{transform:scaleY(1)}75%,85%{transform:scaleY(.85)}}
+ @keyframes message{0%,40%{opacity:1}45%,100%{opacity:0}}@keyframes signal{to{stroke-dashoffset:-60}}
+ @media(prefers-reduced-motion:reduce){*{animation:none!important}.snow,.sleigh,.steam,.msg-b{display:none}}
+</style><g clip-path="url(#frame)"><rect x="0" y="0" width="1200" height="155" rx="0" fill="url(#sky)" stroke="none"/><text x="38" y="42" font-family="Consolas,monospace" font-size="14" font-weight="700" fill="#126957">02 / SANTA&#x27;S PROJECT WORKSHOP</text><text x="36" y="88" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" fill="#183A4C">Three problems. One builder&#x27;s instinct.</text><text x="38" y="121" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#406072">Real projects, wrapped in a little winter imagination.</text><g transform="translate(1058 96) scale(1.1)"><g class="walk"><path d="M-25 12V-8H7V-25H25V4L15 10H-8V26H-15V12M9 10V26H16V10" fill="#B98D68" stroke="none" stroke-width="2" class=""/><path d="M11-23L5-36V-44M5-35L-3-40M21-23L29-37V-44M29-36L37-42" fill="none" stroke="#CDA77D" stroke-width="4" class=""/><circle cx="25" cy="-17" r="4" fill="#E34D59" class="lights"/><rect x="16" y="-23" width="3" height="3" rx="0" fill="#102131" stroke="none"/><rect x="-26" y="-25" width="29" height="20" rx="0" fill="#E34D59" stroke="none"/><path d="M-12-25V-5M-26-15H3" fill="none" stroke="#83551C" stroke-width="3" class=""/></g></g></g></svg>

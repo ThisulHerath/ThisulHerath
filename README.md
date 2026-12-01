@@ -1,62 +1,107 @@
-<p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/00-arrival-day.svg" /><img src="./assets/orbital/00-arrival.svg" width="100%" alt="Thisul Herath — Christmas in Orbit. Animated snowfall and a Santa hat on my orbital emblem. AI/ML, full-stack and mobile development. Sri Lanka, UTC+05:30." /></picture>
-</p>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/christmas/hero-day.svg" /><img src="./assets/christmas/hero.svg" width="100%" alt="Thisul Herath — The North Pole Orbital Lab, Christmas 2026. Building intelligence. Spreading Christmas magic. AI/ML, Python, full-stack and mobile development." /></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/00-winter-transmission-day.svg" /><img src="./assets/orbital/00-winter-transmission.svg" width="100%" alt="Christmas in Orbit: Let it snow. Let ideas glow. A snowy Christmas tree, twinkling fairy lights and warm wishes for bright builds." /></picture>
+**[Portfolio](https://portfolio-lemon-two-47.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/thisul/)** · **[Kaggle](https://kaggle.com/thisulherath)** · **[Email](mailto:thisulh@gmail.com)**
 
-<p align="center">
-  <a href="https://portfolio-lemon-two-47.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/link-portfolio-day.svg" /><img src="./assets/orbital/link-portfolio.svg" width="180" alt="Visit my portfolio" /></picture></a>
-  <a href="https://www.linkedin.com/in/thisul/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/link-linkedin-day.svg" /><img src="./assets/orbital/link-linkedin.svg" width="180" alt="Connect on LinkedIn" /></picture></a>
-  <a href="https://kaggle.com/thisulherath"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/link-kaggle-day.svg" /><img src="./assets/orbital/link-kaggle.svg" width="180" alt="Explore my Kaggle profile" /></picture></a>
-  <a href="mailto:thisulh@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/link-email-day.svg" /><img src="./assets/orbital/link-email.svg" width="180" alt="Email Thisul" /></picture></a>
-</p>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/christmas/countdown-day.svg" /><img src="./assets/christmas/countdown.svg" width="100%" alt="Days until Christmas, calculated in Asia/Colombo and refreshed daily. Snapshot date shown inside." /></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/01-flight-deck-day.svg" /><img src="./assets/orbital/01-flight-deck.svg" width="100%" alt="Flight deck: IT undergraduate in Sri Lanka. Machine learning, web and mobile. Exploring advanced NLP and React Native. My workflow: experiment → API → interface. Open to AI/ML collaboration." /></picture>
+<!-- countdown:start -->
+23 days until Christmas · Asia/Colombo · snapshot 2026-12-02.
+<!-- countdown:end -->
 
-I started with **Java** and found my curiosity in **Python**. Now I connect the pieces: a dataset worth questioning, a model worth testing, and an interface that makes the result useful.
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/christmas/crew-day.svg" /><img src="./assets/christmas/crew.svg" width="100%" alt="Meet the lab crew: PIP the penguin, NOVA the arctic fox, BYTE the debugging cat, ORBIT the research robot and RUDY the reindeer." /></picture>
 
-<br />
+## The Research Station
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/02-missions-day.svg" /><img src="./assets/orbital/02-missions.svg" width="100%" alt="Mission archive — selected projects. Three problems. One instinct: make information useful." /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/christmas/station-day.svg" /><img src="./assets/christmas/station.svg" width="100%" alt="A warm terminal laboratory with PIP at a desk, a Christmas tree and a snowy aurora window." /></picture>
 
-<a href="https://github.com/ThisulHerath/Telco-Customer-Churn-ML"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/02a-churn-day.svg" /><img src="./assets/orbital/02a-churn.svg" width="100%" alt="Explore Telco Customer Churn: a machine learning pipeline with data preparation, feature engineering, experiment tracking, API serving and a container build workflow. Python, MLflow, FastAPI, Docker and GitHub Actions." /></picture></a>
+I'm **Thisul Herath**, an **IT undergraduate in Sri Lanka**, working across **machine learning, full-stack development, and mobile apps**. I started with **Java** and found my curiosity in **Python**. Now I connect the pieces: a dataset worth questioning, a model worth testing, and an interface that makes the result useful.
 
-<a href="https://github.com/ThisulHerath/UNI-VAULT"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/02b-univault-day.svg" /><img src="./assets/orbital/02b-univault.svg" width="100%" alt="Explore UniVault: a mobile platform for sharing study notes, reviewing resources, organizing collections and forming study groups. React Native, Expo, TypeScript, Node.js and MongoDB." /></picture></a>
+**Exploring:** advanced NLP, AI/ML projects, and React Native. **Open to:** AI/ML collaborations and building useful software.
 
-<a href="https://github.com/ThisulHerath/ShareBite-LK"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/02c-sharebite-day.svg" /><img src="./assets/orbital/02c-sharebite.svg" width="100%" alt="Explore ShareBite LK: a team project connecting surplus food from Sri Lankan businesses with people and community groups nearby. React, Vite, Express, MongoDB and JWT." /></picture></a>
+## Santa's Project Workshop
 
-<p align="right"><a href="https://github.com/ThisulHerath?tab=repositories">Explore all repositories →</a></p>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/christmas/workshop-day.svg" /><img src="./assets/christmas/workshop.svg" width="100%" alt="RUDY delivers gifts to the project workshop. Three real projects, each with its own winter environment." /></picture>
 
-<br />
+<a href="https://github.com/ThisulHerath/Telco-Customer-Churn-ML"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/projects/project-churn-day.svg" /><img src="./assets/projects/project-churn.svg" width="100%" alt="An AI lab with animated data particles and a model-to-API pipeline." /></picture></a>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/03-equipment-day.svg" /><img src="./assets/orbital/03-equipment.svg" width="100%" alt="Equipment bay. Data: Python, R, SQL, scikit-learn, TensorFlow, PyTorch, Pandas, NumPy and Jupyter. Apps: JavaScript, TypeScript, Java, React, React Native, Node.js, Express and Spring Boot. Delivery: MongoDB, PostgreSQL, MySQL, Supabase, Docker, GitHub Actions, Git, Postman and Ubuntu. Also C++, HTML, CSS, Keras, OpenCV and Matplotlib." /></picture>
+### [Telco Customer Churn](https://github.com/ThisulHerath/Telco-Customer-Churn-ML)
 
-<br />
+From customer data to a prediction service. A machine learning pipeline covering data preparation, feature engineering, experiment tracking and API serving, with a container build workflow.
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/04-flight-path-day.svg" /><img src="./assets/orbital/04-flight-path.svg" width="100%" alt="Flight path: Java foundations, Python and ML experiments, web and mobile builds, and ongoing exploration of NLP. No final level, just better questions and more useful builds." /></picture>
+`Python · MLflow · FastAPI · Docker · GitHub Actions`
 
-<br />
+<a href="https://github.com/ThisulHerath/UNI-VAULT"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/projects/project-univault-day.svg" /><img src="./assets/projects/project-univault.svg" width="100%" alt="A cozy digital library with warm shelves, a floating open book and PIP organizing knowledge." /></picture></a>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/05-telemetry-day.svg" /><img src="./assets/orbital/05-telemetry.svg" width="100%" alt="GitHub telemetry: public repositories, stars, followers and repositories by primary language. Updated daily by GitHub Actions; snapshot date shown in the graphic." /></picture>
+### [UniVault](https://github.com/ThisulHerath/UNI-VAULT)
+
+A shared home for student knowledge. A mobile platform for sharing study notes, reviewing resources, organizing collections and forming study groups.
+
+`React Native · Expo · TypeScript · Node.js · MongoDB`
+
+<a href="https://github.com/ThisulHerath/ShareBite-LK"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/projects/project-sharebite-day.svg" /><img src="./assets/projects/project-sharebite.svg" width="100%" alt="A snowy village with food donation gifts and an animated delivery route." /></picture></a>
+
+### [ShareBite LK](https://github.com/ThisulHerath/ShareBite-LK)
+
+Connecting surplus food with people nearby. A team project for Sri Lankan businesses to list surplus food and for individuals and community groups to discover and reserve it before collection deadlines.
+
+`React · Vite · Express · MongoDB · JWT`
+
+[Explore all repositories →](https://github.com/ThisulHerath?tab=repositories)
+
+## Elf Engineering Laboratory
+
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/christmas/equipment-day.svg" /><img src="./assets/christmas/equipment.svg" width="100%" alt="Four readable tool categories, animated scan lines, BYTE the sleeping debugging cat and ORBIT inspecting equipment." /></picture>
+
+**Data & AI:** Python, R, SQL, scikit-learn, TensorFlow, PyTorch, Keras, Pandas, NumPy, Jupyter, OpenCV, Matplotlib.
+
+**Web & mobile:** JavaScript, TypeScript, Java, C++, React, React Native, Node.js, Express, Spring Boot, HTML, CSS.
+
+**Databases & infrastructure:** MongoDB, PostgreSQL, MySQL, Supabase, Docker, Ubuntu.
+
+**Developer tools:** Git, GitHub Actions, Postman.
+
+## The Snowy Expedition
+
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/christmas/expedition-day.svg" /><img src="./assets/christmas/expedition.svg" width="100%" alt="Illuminated mountain checkpoints: Java foundations → Python and ML → web and mobile → NLP and intelligent applications." /></picture>
+
+Java foundations → Python and machine learning → Web and mobile development → NLP and intelligent applications.
+
+## North Pole Mission Control
+
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stats/mission-control-day.svg" /><img src="./assets/stats/mission-control.svg" width="100%" alt="Real public repository count, stars on original public repositories, followers, and repository counts by primary language. Snapshot date shown in the graphic." /></picture>
+
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/stats/contribution-village-day.svg" /><img src="./assets/stats/contribution-village.svg" width="100%" alt="A gift collection trail preserving real daily GitHub contribution counts. Each gift is one day, colour follows GitHub intensity. Sunday is at the top." /></picture>
+
+Activity uses the public [GitHub calendar](https://github.com/ThisulHerath). The language chart counts original public repositories by primary language; it is not a percentage of code.
+
+<!-- telemetry:start -->
+**29 public repositories · 4 stars on original public repos · 9 followers · 437 contributions in the displayed calendar.** Snapshot: 2026-12-01 18:22 UTC.
+<!-- telemetry:end -->
 
 <details>
-  <summary>Contribution orbit · watch the trail</summary>
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThisulHerath/ThisulHerath/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/ThisulHerath/ThisulHerath/output/github-contribution-grid-snake.svg" width="100%" alt="An animated snake tracing my GitHub contribution calendar, regenerated daily." />
-  </picture>
+<summary>The original contribution snake · still on patrol</summary>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ThisulHerath/ThisulHerath/output/github-contribution-grid-snake-dark.svg" /><img src="https://raw.githubusercontent.com/ThisulHerath/ThisulHerath/output/github-contribution-grid-snake.svg" width="100%" alt="Daily GitHub contribution snake, preserved from the original orbital theme." /></picture>
+
 </details>
 
-<br />
+## Letters to the Research Station
 
-<picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/06-contact-day.svg" /><img src="./assets/orbital/06-contact.svg" width="100%" alt="Open a channel. Have a curious problem? Let's build something useful. AI/ML ideas, interesting datasets and thoughtful software. Collaboration welcome." /></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="./assets/christmas/contact-day.svg" /><img src="./assets/christmas/contact.svg" width="100%" alt="NOVA delivers a floating letter to a red Christmas mailbox beneath a warm lantern." /></picture>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/thisul/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/link-linkedin-day.svg" /><img src="./assets/orbital/link-linkedin.svg" width="180" alt="Connect on LinkedIn" /></picture></a>
-  <a href="mailto:thisulh@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/link-email-day.svg" /><img src="./assets/orbital/link-email.svg" width="180" alt="Email thisulh@gmail.com" /></picture></a>
-  <a href="https://portfolio-lemon-two-47.vercel.app/"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/link-portfolio-day.svg" /><img src="./assets/orbital/link-portfolio.svg" width="180" alt="Visit my portfolio" /></picture></a>
-  <a href="https://www.instagram.com/_thisul_herath"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/orbital/link-instagram-day.svg" /><img src="./assets/orbital/link-instagram.svg" width="180" alt="Find me on Instagram" /></picture></a>
-</p>
+**Have a curious problem? Let's build something useful.**
 
-<p align="center"><sub>❄️ A little snow. A little Christmas magic. Still building for the next orbit. 🎄</sub></p>
+[LinkedIn](https://www.linkedin.com/in/thisul/) · [Email — thisulh@gmail.com](mailto:thisulh@gmail.com) · [Portfolio](https://portfolio-lemon-two-47.vercel.app/) · [Instagram](https://www.instagram.com/_thisul_herath) · [Kaggle](https://kaggle.com/thisulherath)
+
+<details>
+<summary>Animation alternatives · GIF & still-image editions</summary>
+
+If your viewer pauses SVG animation, open the [animated hero GIF](./assets/christmas/hero.gif) or [daytime hero GIF](./assets/christmas/hero-day.gif).
+
+<img src="./assets/characters/crew.gif" width="100%" alt="Animated GIF of PIP, NOVA, BYTE, ORBIT and RUDY in their shared winter world." />
+
+[Still-image hero](./assets/static/hero.png) · [All still images](./assets/static/) · [Theme and update guide](./docs/SEASONAL.md)
+
+</details>
+
+<p align="center"><sub>THE NORTH POLE ORBITAL LAB · CHRISTMAS 2026 · ALWAYS CURIOUS</sub></p>

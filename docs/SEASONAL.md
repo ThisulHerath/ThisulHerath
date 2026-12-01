@@ -1,0 +1,77 @@
+# North Pole Orbital Lab · Christmas 2026
+
+This is a GitHub profile README, built from local SVG illustrations and ordinary Markdown. The README contains no client-side scripts. The JavaScript in the optional local preview only controls the preview's appearance.
+
+## What changed
+
+The orbital identity now lives in a winter research world: a polar observatory, a terminal laboratory, three different project environments, an equipment laboratory, a mountain expedition and a lantern-lit mailbox. PIP, NOVA, BYTE, ORBIT and RUDY share one pixel-inspired character system. Profile information, technologies, project links and contact destinations were retained. Project illustrations are conceptual artwork, not product screenshots or performance claims.
+
+The existing orbital generator, telemetry script, assets and daily contribution snake remain available. The prior README is archived in [profile-orbital.md](profile-orbital.md).
+
+## Files
+
+- `scripts/north_pole.py`: palette, original characters, shared animation rules and seasonal scenes.
+- `scripts/generate_assets.py`: selects the Christmas or original orbital artwork generator.
+- `scripts/update_seasonal.py`: real public data, seasonal stats, contribution gifts and the Colombo countdown.
+- `scripts/render_assets.py`: browser-rendered PNG stills and GIF alternatives.
+- `scripts/preview_profile.py`: local README preview with day/night buttons.
+- `scripts/validate_profile.py`: reference, syntax, data and countdown checks.
+- `scripts/requirements-preview.txt`: optional rendering dependencies; generation and daily updates use only Python's standard library.
+- `assets/christmas/`: animated scenes and their light variants, plus hero GIFs.
+- `assets/projects/`: separate AI laboratory, digital library and community village scenes.
+- `assets/characters/`: individual mascot SVGs and crew GIFs.
+- `assets/stats/`: real public data snapshot, stats and contribution calendar images.
+- `assets/static/`: PNG editions of all seasonal SVGs, taken at render time.
+- `.github/workflows/profile-telemetry.yml`: extended existing daily updater; `snake.yml` remains unchanged.
+
+## Preview and rebuild
+
+From the repository root:
+
+```powershell
+python scripts/generate_assets.py
+python scripts/update_seasonal.py --offline
+python -m pip install -r scripts/requirements-preview.txt
+python scripts/preview_profile.py
+Start-Process .preview/christmas.html
+```
+
+Choose Daytime or Nighttime. Append `?theme=day` or `?theme=night` to the preview URL to choose the initial appearance. GitHub itself selects images through `picture` and the viewer's light/dark preference, not clock time.
+
+To fetch a fresh public snapshot, run `python scripts/update_seasonal.py` without `--offline`. Fetching completes before the cached snapshot is replaced; a failure does not create invented or empty numbers. The calendar comes from GitHub's public profile calendar HTML; if its markup changes, the parser fails explicitly so it can be repaired.
+
+Generate still images and optimized animation alternatives:
+
+```powershell
+python scripts/render_assets.py
+```
+
+The renderer uses installed Chrome on Windows. Elsewhere install Chromium with `python -m playwright install chromium`. `--stills-only` skips GIF generation. Static PNGs and GIFs are render-time snapshots; daily activity and countdown are maintained in SVG, not in those archived PNGs. Re-render after visual changes.
+
+Validate with `python scripts/validate_profile.py` (requires PyYAML, `python -m pip install PyYAML`).
+
+## Automatic updates
+
+After you approve and publish the files, enable Actions in the profile repository and allow **Read and write permissions** under Settings → Actions → General → Workflow permissions. The existing `Refresh North Pole mission control` workflow uses the built-in `GITHUB_TOKEN`; no personal token is required. Run it once from Actions → Run workflow. The current work has not been committed, pushed or dispatched.
+
+The workflow is scheduled at **18:37 UTC / 00:07 Asia/Colombo** each day. [GitHub schedules can be delayed](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule). The countdown uses the Colombo date at generation time, displays the snapshot date, says Merry Christmas on December 25, and targets the following Christmas after December 25. It is a daily snapshot, not a live client timer. Marked blocks in the README also receive a selectable countdown and activity summary; the updater preserves content outside those blocks.
+
+Public repositories and followers come from the GitHub users API. Stars sum original public repositories, excluding forks. Language bars count original public repositories with detected primary languages; they do not represent code percentages. Each contribution gift retains the real calendar date, count and GitHub intensity in its SVG title. The count covers the displayed date range, not a fabricated streak or score. Private activity is only represented to the extent it is aggregated on the publicly visible calendar.
+
+The original snake continues to regenerate on its own existing daily workflow and output branch. No third-party statistics image service is used. The [users REST API](https://docs.github.com/en/rest/users/users#get-a-user) and publicly displayed calendar are the sources of truth.
+
+## Animation compatibility
+
+SVG animation was checked in Chromium both as a document and through README-style image embedding. Self-contained CSS animates layered snow, aurora, stars, Christmas lights, mascot idle actions, a satellite and an occasional 32-second sleigh pass. There are no SVG scripts, external fonts, embedded remote images or foreign objects. Reduced-motion preferences pause decorative animation; snow and the sleigh are hidden.
+
+GitHub's read-only Markdown API was also used to check that it preserves `picture` and light/dark media markup. This is not an end-to-end published-profile animation test: the redesign has not been published. GitHub caching, browser settings and third-party Markdown viewers may freeze SVG motion. Every scene has a readable first frame and the full professional content is repeated as selectable Markdown. The README links to local hero GIFs and includes a crew GIF alternative; PNG stills cover the entire theme. GIFs cannot respond to reduced-motion settings by themselves, so motion-sensitive visitors should use the PNG editions. GIF sampling is 3 frames per second to keep repository downloads small; it is less fluid than the SVG edition. The final second blends back to frame zero to soften the GIF loop seam; independent SVG animations loop at their own staggered periods.
+
+## Change or disable the season
+
+Edit palette, scenery or characters in `scripts/north_pole.py`, then regenerate scenes, stats and PNG/GIF editions. The original generator in `scripts/build_profile.py` is independent, so another seasonal library can replace North Pole scenes without rewriting data collection.
+
+To return to the previous profile, copy `docs/profile-orbital.md` to `README.md` and change its `../assets/` paths back to `./assets/`. Run `python scripts/generate_assets.py --theme orbital` to rebuild the previous assets. Remove the `python scripts/update_seasonal.py` line and seasonal `git add` line from the daily telemetry workflow to disable seasonal updates; keep `update_telemetry.py` and the snake workflow. Archive seasonal assets rather than deleting unrelated files. To return to Christmas, restore the Christmas README from the reviewed revision and run the Christmas generator again.
+
+## Verification limits
+
+Desktop and mobile appearance previews, both colour schemes, XML/Python/workflow syntax, local destinations, countdown year/date boundaries and exact contribution tile values are checked. External destinations inherited from the original README are preserved and checked for HTTP reachability where possible. The project repositories, portfolio, Kaggle and Instagram returned HTTP 200; LinkedIn returned its anti-automation response (999), so its inherited link was preserved but could not be verified automatically. GitHub Actions cannot be run end to end until this revision is published with your approval.
