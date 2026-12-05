@@ -1,0 +1,22 @@
+{
+  "source": "environment-atlas.png",
+  "size": [
+    1199,
+    1312
+  ],
+  "grid": [
+    2,
+    4
+  ],
+  "order": [
+    "briefing",
+    "intelligence",
+    "workshop",
+    "recon",
+    "signals",
+    "radio",
+    "lounge",
+    "corridor"
+  ],
+  "processing": "Grid extraction and JPEG encoding only; no scene edits."
+}

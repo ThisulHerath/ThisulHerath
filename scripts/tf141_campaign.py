@@ -86,9 +86,16 @@ MOTION = """
 
 def generate():
     bunker.SECTIONS=[('00-surface',0,320,640),('01-dossier',320,250,460),('02-laboratories',570,225,600),('03-equipment',795,225,420),('04-road-ahead',795,225,380),('04-telemetry',1020,220,540),('06-extraction',1020,220,320),('07-ceasefire',1240,296,430)]
+    distinct_rooms=(ASSETS/'rooms/briefing.jpg').is_file()
+    old_filter=bunker.SCENE_FILTER
+    if distinct_rooms:bunker.SCENE_FILTER={'00-surface'}
     bunker.contents=scene;bunker.STYLE=BASE_STYLE+MOTION
     try:bunker.generate()
-    finally:bunker.contents=BASE_CONTENTS;bunker.STYLE=BASE_STYLE;bunker.SECTIONS=BASE_SECTIONS
+    finally:
+        bunker.contents=BASE_CONTENTS;bunker.STYLE=BASE_STYLE;bunker.SECTIONS=BASE_SECTIONS;bunker.SCENE_FILTER=old_filter
+    if distinct_rooms:
+        from bunker_rooms import generate as generate_rooms
+        generate_rooms()
 
 
 if __name__=='__main__':generate()

@@ -1,5 +1,15 @@
 # North Pole Orbital Lab · Christmas 2026
 
+## Active lower-floor redesign: distinct campaign locations
+
+The approved opening remains unchanged. Seven lower scenes now use new original environment plates generated as one cohesive production atlas: overhead briefing table, cold intelligence lab, low-angle engineering bay, satellite terrain, large physical signals monitor, radio room and fireplace lounge. Camera angles, lighting and text placements differ by scene; the same left-text/right-room cutaway is no longer repeated.
+
+`scripts/bunker_rooms.py` owns these scenes. `scripts/tf141_campaign.py` detects `assets/frozen-bunker/rooms/briefing.jpg`, preserves the existing hero generator, and composes only the lower floors with the new renderer. The scheduled updater uses that same entry point, reusing fixed JPEG scenery without image-generation calls. Existing professional facts, accessible text, links, countdown and public-data snapshot are retained.
+
+Source and provenance: `assets/frozen-bunker/rooms/environment-atlas.png`, `atlas.json` and `ART-DIRECTION.txt`. Derivative JPEGs are exact grid-cell extractions with format compression; no people, game logos, downloaded screenshots or new operator artwork were added. Static cinematic human artwork is still pending separately. The generated room plates do not solve that missing-character requirement or claim to.
+
+Review `.preview/distinct-rooms-desktop.png` and `.preview/distinct-rooms-mobile.png`; the previous layout is `.preview/unique-rooms-before/desktop.png`. Open `.preview/christmas.html` for the local embedded SVG preview. The first desktop and mobile hero file hashes were explicitly checked against the saved before-state.
+
 ## Active state: clean environment-only fallback
 
 The latest correction removes all procedural human operator drawings, their independent head/arm/body rigs, and the exported `operator-art/*.svg` files. The helicopter, weak blast-door overlay, flat dish, and extra foreground cartoon animals have also been removed from the active campaign renderer. No realistic replacement characters have been claimed. The cinematic bunker artwork, uninterrupted architecture, professional facts, internship availability, links, real stats, contribution history and daily Asia/Colombo countdown remain.

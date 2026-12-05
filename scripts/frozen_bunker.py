@@ -14,6 +14,7 @@ ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'assets/frozen-bunker'
 WHITE,ICE,AMBER,MUTED='#EDF1EA','#A8DDE5','#F0C17C','#BCC9CB'
 SECTIONS=[('00-surface',0,320,480),('01-dossier',320,250,460),('02-laboratories',570,225,600),('03-equipment',795,225,420),('04-telemetry',1020,220,540),('05-comms',1240,296,300)]
+SCENE_FILTER=None
 
 
 def t(x,y,s,size=18,c=WHITE,b=False):
@@ -140,6 +141,9 @@ def generate():
     art=base64.b64encode((OUT/'environment.jpg').read_bytes()).decode()
     total=sum(s[3] for s in SECTIONS[1:]);start=0
     for index,(name,source_y,source_h,h) in enumerate(SECTIONS):
+        if SCENE_FILTER is not None and name not in SCENE_FILTER:
+            if index:start+=h
+            continue
         image=f'<svg x="0" y="0" width="1200" height="{h}" viewBox="0 {source_y} 1024 {source_h}" preserveAspectRatio="none"><image width="1024" height="1536" href="data:image/jpeg;base64,{art}"/></svg>'
         defs='''<defs><linearGradient id="surfaceShade"><stop stop-color="#081423" stop-opacity=".92"/><stop offset=".65" stop-color="#081423" stop-opacity=".5"/><stop offset="1" stop-color="#081423" stop-opacity="0"/></linearGradient><linearGradient id="wallShade"><stop stop-color="#08111A" stop-opacity=".2"/><stop offset=".16" stop-color="#08111A" stop-opacity=".84"/><stop offset=".57" stop-color="#08111A" stop-opacity=".84"/><stop offset=".76" stop-color="#08111A" stop-opacity=".05"/></linearGradient><linearGradient id="metal"><stop stop-color="#22333F"/><stop offset=".5" stop-color="#7C9198"/><stop offset="1" stop-color="#1D2C35"/></linearGradient><linearGradient id="search"><stop stop-color="#E8E6D6" stop-opacity=".18"/><stop offset="1" stop-color="#E8E6D6" stop-opacity="0"/></linearGradient></defs>'''
         body=image
