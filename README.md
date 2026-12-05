@@ -5,7 +5,7 @@
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/christmas/countdown-day.svg" /><img src="./assets/christmas/countdown.svg" width="100%" alt="Days until Christmas, calculated in Asia/Colombo and refreshed daily. Snapshot date shown inside." /></picture>
 
 <!-- countdown:start -->
-21 days until Christmas · Asia/Colombo · snapshot 2026-12-04.
+20 days until Christmas · Asia/Colombo · snapshot 2026-12-05.
 <!-- countdown:end -->
 
 <picture><source media="(prefers-color-scheme: light)" srcset="./assets/christmas/crew-day.svg" /><img src="./assets/christmas/crew.svg" width="100%" alt="Meet the lab crew: PIP the penguin, NOVA the arctic fox, BYTE the debugging cat, ORBIT the research robot and RUDY the reindeer." /></picture>
@@ -102,7 +102,7 @@ Java foundations → Python and machine learning → Web and mobile development 
 Activity uses the public [GitHub calendar](https://github.com/ThisulHerath). The language chart counts original public repositories by primary language; it is not a percentage of code.
 
 <!-- telemetry:start -->
-**29 public repositories · 4 stars on original public repos · 9 followers · 464 contributions in the displayed calendar.** Snapshot: 2026-12-03 19:57 UTC.
+**29 public repositories · 4 stars on original public repos · 9 followers · 468 contributions in the displayed calendar.** Snapshot: 2026-12-05 01:20 UTC.
 <!-- telemetry:end -->
 
 <br clear="all" />
