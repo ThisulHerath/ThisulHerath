@@ -1,5 +1,13 @@
 # North Pole Orbital Lab · Christmas 2026
 
+## Current compact edition: Winter Ops
+
+The current README uses the **Winter Ops** tactical Christmas redesign. This is original Call of Duty-inspired graphic design, without game logos or extracted game assets. Its palette, condensed typography, radar, animated signals, gift crates and snow are defined in `scripts/winter_ops.py`. Rebuild it using `python scripts/winter_ops.py`; `update_seasonal.py` also rebuilds it after collecting daily data. The prior North Pole assets remain available.
+
+The dossier is one continuous SVG background, with a separate mobile portrait layout. GitHub still controls the surrounding page colour. Working project and contact links sit below the image because links inside an SVG displayed as an image are not interactive. Full selectable text remains in an expandable section. Both light and dark GitHub pages show the same intentional tactical night-vision palette.
+
+The desktop preview measured approximately 2,519 pixels against the previous 7,093 pixels, about 65% less scrolling at the same viewport. Review it at `.preview/christmas.html` before approving a commit. PNG review copies are in `.preview/winter-ops-desktop.png` and `.preview/winter-ops-mobile.png`.
+
 This is a GitHub profile README, built from local SVG illustrations and ordinary Markdown. The README contains no client-side scripts. The JavaScript in the optional local preview only controls the preview's appearance.
 
 ## What changed

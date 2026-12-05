@@ -132,6 +132,9 @@ def main(offline=False):
             content=re.sub(f'(<!-- {key}:start -->).*?(<!-- {key}:end -->)',lambda m:m[1]+'\n'+text+'\n'+m[2],content,flags=re.S)
         readme.write_text(content,encoding='utf-8')
     print('Seasonal stats and countdown built; snapshot:',data['updated_at'])
+    if 'assets/winter-ops/dossier.svg' in (ROOT/'README.md').read_text(encoding='utf-8'):
+        from winter_ops import generate
+        generate()
 
 
 if __name__=='__main__':

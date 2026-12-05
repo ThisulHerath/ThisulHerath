@@ -18,7 +18,7 @@ def main():
     local+=re.findall(r'\]\((\./[^)]+)\)',readme)
     for ref in local:assert (ROOT/ref).exists(),ref
     assert not re.search(r'<(?:script|iframe|canvas)\b|\bonclick=',readme)
-    for folder in ['christmas','projects','stats','characters']:
+    for folder in ['christmas','projects','stats','characters','winter-ops']:
         for src in (ROOT/'assets'/folder).glob('*.svg'):
             svg=ET.parse(src).getroot()
             for node in svg.iter():
