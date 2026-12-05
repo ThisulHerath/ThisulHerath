@@ -1,0 +1,21 @@
+CURRENT STATUS: NO PROCEDURAL HUMAN OPERATORS ARE RENDERED
+
+The rejected vector Price/Ghost/Soap/Gaz artwork and its rigging were removed.
+The four exported human SVG files were deleted. Active floor images and their
+PNG alternatives are regenerated with environment-only compositions.
+
+The original generated bunker scenery is retained. No new realistic operator
+asset has been generated or claimed. Earlier image-generation attempts returned
+output moderation blocks. No official game assets or random GIFs were downloaded.
+
+Replacement requirement: static, scene-specific, realistic raster artwork only.
+Character animation is not required or permitted as a substitute for quality.
+Prefer complete cinematic scenes with naturally integrated humans and matched
+lighting/contact shadows, rather than isolated cutouts.
+
+Detailed slots: assets/frozen-bunker/STATIC-ART-SLOTS.json
+Exact prompts and dimensions: design/cinematic-v2/manifest.json and prompts/
+Intake/review pipeline: scripts/cinematic_assets.py
+
+No empty boxes or alternative vector people are shown for missing artwork.
+The working README retains its real professional information and fan disclaimer.

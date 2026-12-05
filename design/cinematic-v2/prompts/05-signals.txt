@@ -5,5 +5,7 @@ Camera/composition: Side-angle 40mm camera: Gaz seated at communications console
 Lighting: Cool blue monitors, restrained green LEDs, dim ceiling practical amber.
 Character identity: Gaz: Black British operator with a distinct face, dark cap, headset, short hair; naturally seated and focused.
 Specific scene: Detailed underground server and communications facility. Gaz operates a control panel, not an interchangeable standing pose. The large main physical monitor must have a plain dark screen with clear corners so actual GitHub statistics and contribution data can be placed inside it. Server racks and optical cables recede into depth. No readable or invented metrics in the artwork.
-Animation planning (do not draw effects as flat UI): Real contribution cells and counts inside monitor bounds, signal light on physical hardware, no floating graph across the room.
+Motion rule: STATIC HUMAN ARTWORK ONLY. No movement frames or human rigs. Any later environmental light must preserve the static anatomy.
 Generate one coherent complete scene with characters and environment sharing the same perspective and lighting. No typography.
+
+Priority: static photographic or highly rendered operator artwork; character movement is not required. Reject any cartoon, geometric soldier, repeated upright lineup or pasted-on figure.

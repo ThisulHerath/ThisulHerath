@@ -5,5 +5,7 @@ Camera/composition: 85mm close-up / chest-and-head portrait of Ghost, three-quar
 Lighting: Nearly dark steel corridor; a narrow moving overhead light is to be simulated later from upper left. Cold breath near mouth; faint warm light far behind.
 Character identity: Ghost: highly textured skull-pattern balaclava, detailed fabric and realistic exposed expressive eyes, dark hood and headset.
 Specific scene: Photorealistic close portrait inside an underground winter corridor, not a cartoon mask. Leave left third dark for optional one-line subtitle. Face must be recognizable even in the unilluminated base frame. Consistent metal architecture and frosted air. No text.
-Animation planning (do not draw effects as flat UI): 8–15 second local light/mask reveal, light moving across detailed raster face, subtle breath and foreground snow. No full-body opacity substitute.
+Motion rule: STATIC HUMAN ARTWORK ONLY. No movement frames or human rigs. Any later environmental light must preserve the static anatomy.
 Generate one coherent complete scene with characters and environment sharing the same perspective and lighting. No typography.
+
+Priority: static photographic or highly rendered operator artwork; character movement is not required. Reject any cartoon, geometric soldier, repeated upright lineup or pasted-on figure.

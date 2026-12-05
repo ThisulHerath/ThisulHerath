@@ -5,5 +5,7 @@ Camera/composition: Wide 35mm intimate ensemble interior. Natural mixed seated a
 Lighting: Warm fireplace and tree practical lighting; cool snowfall visible through curved exterior window.
 Character identity: Ghost preserves detailed mask and headset; Price has boonie hat and beard; Soap has mohawk; Gaz is distinctly recognizable. Match all earlier identities.
 Specific scene: Ghost sits relaxing on a sofa; Price leans back with a coffee mug; Soap works casually on a research laptop and interacts with a small natural penguin; Gaz hangs a Christmas ornament on the tree. Warm bunker lounge, restrained red decorations, gifts, rising mug steam, snowy window, small arctic fox curled beside the fireplace. An empty dark upper wall remains for mission-complete wording. Ghost may wear a subtle Santa hat over the hood, without childish styling. Natural contact shadows and believable shared lighting for every character.
-Animation planning (do not draw effects as flat UI): Local fireplace illumination, steam, light flicker and window snow. No rotating or bouncing bodies.
+Motion rule: STATIC HUMAN ARTWORK ONLY. No movement frames or human rigs. Any later environmental light must preserve the static anatomy.
 Generate one coherent complete scene with characters and environment sharing the same perspective and lighting. No typography.
+
+Priority: static photographic or highly rendered operator artwork; character movement is not required. Reject any cartoon, geometric soldier, repeated upright lineup or pasted-on figure.

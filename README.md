@@ -10,6 +10,8 @@
 <picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/07-ceasefire-mobile.svg" /><img src="./assets/frozen-bunker/07-ceasefire.svg" width="100%" alt="Task Force 141 — Frozen Bunker fan-inspired campaign: 07-ceasefire. Essential professional information is available in the text edition below." /></picture>
 </p>
 
+**Visual status:** environment-only edition. All vector operator figures have been removed. Static cinematic operator scenes are pending suitable artwork; [asset requirements](./design/cinematic-v2/README.md).
+
 **Fan-inspired personal portfolio concept. Not an official Call of Duty, Activision, or Task Force 141 project.**
 
 **PROJECT LABS:** [Telco Customer Churn](https://github.com/ThisulHerath/Telco-Customer-Churn-ML) · [UniVault](https://github.com/ThisulHerath/UNI-VAULT) · [ShareBite LK](https://github.com/ThisulHerath/ShareBite-LK)
@@ -22,7 +24,7 @@
 **[Portfolio](https://portfolio-lemon-two-47.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/thisul/)** · **[Kaggle](https://kaggle.com/thisulherath)** · **[Email](mailto:thisulh@gmail.com)**
 
 <!-- countdown:start -->
-20 days until Christmas · Asia/Colombo · snapshot 2026-12-05.
+19 days until Christmas · Asia/Colombo · snapshot 2026-12-06.
 <!-- countdown:end -->
 
 ## The Research Station

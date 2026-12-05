@@ -5,5 +5,7 @@ Camera/composition: Top-down oblique 40mm view of a large physical satellite rec
 Lighting: Cool screen light with warm lamp reflection in worn frame.
 Character identity: No human required; optional hands at the display edge must be realistic.
 Specific scene: Photorealistic snowy mountain terrain, shaded ridges, valleys, geographic depth and a few existing paths. No text or labels. Leave four quiet terrain positions for learning checkpoints and a bottom margin for experience-versus-goals explanation. Keep bunker steel frame and elevator edge visible. No flat polygon map or progress bars.
-Animation planning (do not draw effects as flat UI): Subtle moving route indicators added over terrain, not fake satellite video or fabricated coordinates.
+Motion rule: STATIC HUMAN ARTWORK ONLY. No movement frames or human rigs. Any later environmental light must preserve the static anatomy.
 Generate one coherent complete scene with characters and environment sharing the same perspective and lighting. No typography.
+
+Priority: static photographic or highly rendered operator artwork; character movement is not required. Reject any cartoon, geometric soldier, repeated upright lineup or pasted-on figure.

@@ -60,10 +60,8 @@ def elevator(start,h,total):
 
 
 def fox(x,y):
-    b='<ellipse cx="-9" cy="17" rx="35" ry="5" fill="#10171B" opacity=".4"/>'
-    b+=path('M-19 7C-37 3-47-10-56-3C-52 15-32 19-17 12M-23 6C-24-8-6-9 4-3L13-7L17-19L23-10L29-16L29-3L37 3L29 8L16 7L7 13H-13Z','none',0,'#B8C3BA')
-    b+=path('M-13 8L-15 18M4 9L7 18M22 6L20 16','#9CA99F',3)+circle(29,-1,1.2,'#21333A')+circle(37,3,1.5,'#21333A')
-    return f'<g transform="translate({x} {y})"><g class="fox">{b}</g></g>'
+    """No procedural animal sticker; integrated raster wildlife remains."""
+    return ''
 
 
 def contents(name,data,h):
@@ -90,8 +88,6 @@ def contents(name,data,h):
         b+=p(214,125,"I'm Thisul Herath, an IT undergraduate in Sri Lanka focused on AI and machine learning.",48,20)
         b+=p(214,212,'My main interests are LLMs, RAG and agentic AI: connecting knowledge, tools and multi-step reasoning to practical problems.',49,19)
         b+=p(214,320,'Python experimentation comes first. Full-stack web and mobile skills help me turn AI ideas into usable applications; Java underpins that software work.',49,18)
-        # Frosted observation glass, with an occasional polar-bear visitor.
-        b+=f'<g class="bear"><ellipse cx="1020" cy="190" rx="45" ry="70" fill="#D8E7EA"/><ellipse cx="994" cy="130" rx="40" ry="28" fill="#D8E7EA"/>{circle(966,132,5,"#425764")}{circle(1014,110,9,"#D8E7EA")}</g>'
     elif name=='02-laboratories':
         b+=heading('−02','Project laboratories','THREE CONNECTED EXPERIMENTS')
         entries=[('Telco Customer Churn','Data preparation, feature engineering, experiment tracking and API serving, with a container workflow.','Python · MLflow · FastAPI · Docker · GitHub Actions'),('UniVault','A mobile home for study notes, resource reviews, collections and study groups.','React Native · Expo · TypeScript · Node.js · MongoDB'),('ShareBite LK','A Sri Lankan team project for surplus food listings, local discovery and reservations before collection deadlines.','React · Vite · Express · MongoDB · JWT')]
@@ -166,8 +162,6 @@ def generate():
         # This provides a genuinely readable narrow edition without site CSS.
         texts=re.findall(r'<text\b[^>]*>.*?</text>',body,flags=re.S)
         graphics=re.sub(r'<text\b[^>]*>.*?</text>','',body,flags=re.S)
-        # Counter horizontal scene compression for anatomically proportioned operators.
-        graphics=re.sub(r'(data-operator="[^"]+" transform="translate\()([\d.]+)( [\d.]+\) scale\()([\d.]+)(\)")',lambda m:m[1]+str(float(m[2])-40)+m[3]+f'{float(m[4])*1.6:g} {float(m[4]):g}'+m[5],graphics)
         mobile_text=[]
         for node in texts:
             node=re.sub(r'x="([\d.]+)"',lambda m:f'x="{float(m[1])/2:g}"',node,count=1)

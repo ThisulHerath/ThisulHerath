@@ -27,6 +27,7 @@ def check(data):
     issues=[]
     for asset in data['assets']:
         src=ROOT/(asset.get('source') or '__missing__')
+        if not asset.get('required',True) and not src.is_file():continue
         if not src.is_file():issues.append(asset['id']+': missing source');continue
         if not asset.get('license_or_generation_record'):issues.append(asset['id']+': provenance required')
         if not asset.get('reviewed'):issues.append(asset['id']+': visual review required')
@@ -133,6 +134,7 @@ def build(data):
     dest=DRAFT/'rendered';dest.mkdir(parents=True,exist_ok=True)
     markup=['# Cinematic v2 — isolated review draft','Working README and Actions are unchanged.']
     for a in data['assets']:
+        if not a.get('required',True) and not (ROOT/(a.get('source') or '__missing__')).is_file():continue
         for mobile in [False,True]:
             name=a['id']+('-mobile' if mobile else '')+'.svg'
             svg=draft_svg(a,stats,mobile);(dest/name).write_text(svg,encoding='utf-8')

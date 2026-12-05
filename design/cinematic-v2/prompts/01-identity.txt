@@ -5,5 +5,7 @@ Camera/composition: High three-quarter 35mm view over a physical briefing table.
 Lighting: Overhead amber practical lamp; cool intelligence monitor fill from far left.
 Character identity: Price: same beard, boonie hat, facial structure and jacket as the hero.
 Specific scene: Price studies a real paper intelligence map on a scratched metal command table. Empty dossier paper and a frosted identification surface in lower left remain legible and plain for typography. Winter communications equipment, radio in hand, dark olive command room, realistic hands bearing weight on table.
-Animation planning (do not draw effects as flat UI): Subtle local monitor light and dust. No fake arm movements or sliding walking cutouts.
+Motion rule: STATIC HUMAN ARTWORK ONLY. No movement frames or human rigs. Any later environmental light must preserve the static anatomy.
 Generate one coherent complete scene with characters and environment sharing the same perspective and lighting. No typography.
+
+Priority: static photographic or highly rendered operator artwork; character movement is not required. Reject any cartoon, geometric soldier, repeated upright lineup or pasted-on figure.

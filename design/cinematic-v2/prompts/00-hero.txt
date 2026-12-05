@@ -5,5 +5,7 @@ Camera/composition: Eye-level 50mm medium shot; Ghost in right foreground waist-
 Lighting: Cold moonlight from upper left; warm doorway rim light from right.
 Character identity: Ghost: realistic detailed skull-pattern balaclava, textured dark hood, headset, visible expressive human eyes. Price: recognizable boonie hat, detailed brown beard, weathered commander face.
 Specific scene: Remote snowy mountain bunker at night. Ghost in foreground, snow gathering on his clothing; Price naturally holds a radio near the warm illuminated steel entrance. A realistic helicopter is small and distant in the sky. Searchlight towers, blowing snow, subtle red Christmas bulbs. Realistic foreground/middle/background separation. Leave left typography zone quiet.
-Animation planning (do not draw effects as flat UI): Layered snow, gentle camera push <=1.5%, slow local searchlight illumination. Characters remain a static integrated photographic scene unless real frame sequences are supplied.
+Motion rule: STATIC HUMAN ARTWORK ONLY. No movement frames or human rigs. Any later environmental light must preserve the static anatomy.
 Generate one coherent complete scene with characters and environment sharing the same perspective and lighting. No typography.
+
+Priority: static photographic or highly rendered operator artwork; character movement is not required. Reject any cartoon, geometric soldier, repeated upright lineup or pasted-on figure.

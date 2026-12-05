@@ -5,5 +5,7 @@ Camera/composition: Rear three-quarter 50mm medium shot of Gaz turning toward a 
 Lighting: Frost-blue exterior spill from window; amber desk lamp illuminates physical letter and handset.
 Character identity: Gaz: same identity and headset, natural standing/turning communication posture.
 Specific scene: Realistic communications room with detailed radio hardware, a rugged handset, visible antennas and a realistic satellite-dish structure seen outside through a curved window. A clear physical communications notice or empty paper on desk provides text space for actual contact links and email. No cartoon dish or neon HUD.
-Animation planning (do not draw effects as flat UI): Local transmission interference on an actual small screen; restrained window snow and steam.
+Motion rule: STATIC HUMAN ARTWORK ONLY. No movement frames or human rigs. Any later environmental light must preserve the static anatomy.
 Generate one coherent complete scene with characters and environment sharing the same perspective and lighting. No typography.
+
+Priority: static photographic or highly rendered operator artwork; character movement is not required. Reject any cartoon, geometric soldier, repeated upright lineup or pasted-on figure.

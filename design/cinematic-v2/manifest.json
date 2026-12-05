@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "status": "blocked_missing_artwork",
-  "working_readme_preserved": true,
+  "status": "environment_only_awaiting_static_cinematic_artwork",
+  "working_readme_preserved": false,
   "generator_attempt": {
     "tool": "built-in image_gen",
     "asset": "00-hero",
@@ -32,7 +32,7 @@
       "camera": "Eye-level 50mm medium shot; Ghost in right foreground waist-up, Price at entrance in middle distance. Left 42% dark mountain and sky for identity.",
       "lighting": "Cold moonlight from upper left; warm doorway rim light from right.",
       "character_identity": "Ghost: realistic detailed skull-pattern balaclava, textured dark hood, headset, visible expressive human eyes. Price: recognizable boonie hat, detailed brown beard, weathered commander face.",
-      "animation_plan": "Layered snow, gentle camera push <=1.5%, slow local searchlight illumination. Characters remain a static integrated photographic scene unless real frame sequences are supplied.",
+      "animation_plan": "Static humans only. No walking, breathing, head turns, puppet rigs or image distortions. Environmental effects only.",
       "prompt_file": "design/cinematic-v2/prompts/00-hero.txt",
       "required": true,
       "status": "missing",
@@ -45,7 +45,8 @@
         0.44,
         0.88
       ],
-      "monitor_bounds": null
+      "monitor_bounds": null,
+      "mood": "Mature cinematic military realism; Cold moonlight from upper left; warm doorway rim light from right."
     },
     {
       "id": "01-identity",
@@ -68,7 +69,7 @@
       "camera": "High three-quarter 35mm view over a physical briefing table. Price is leaning over it, not standing posed; table dominates center and left.",
       "lighting": "Overhead amber practical lamp; cool intelligence monitor fill from far left.",
       "character_identity": "Price: same beard, boonie hat, facial structure and jacket as the hero.",
-      "animation_plan": "Subtle local monitor light and dust. No fake arm movements or sliding walking cutouts.",
+      "animation_plan": "Static humans only. No walking, breathing, head turns, puppet rigs or image distortions. Environmental effects only.",
       "prompt_file": "design/cinematic-v2/prompts/01-identity.txt",
       "required": true,
       "status": "missing",
@@ -81,7 +82,8 @@
         0.63,
         0.86
       ],
-      "monitor_bounds": null
+      "monitor_bounds": null,
+      "mood": "Mature cinematic military realism; Overhead amber practical lamp; cool intelligence monitor fill from far left."
     },
     {
       "id": "02-intelligence",
@@ -104,7 +106,7 @@
       "camera": "Over-the-shoulder 45mm view: Ghost seated or leaning at the right-hand terminals; profile mask visible. Three distinct computing stations in one physical laboratory.",
       "lighting": "Monitor-blue and muted green illumination on skull fabric; narrow warm ceiling rim.",
       "character_identity": "Ghost: same detailed skull fabric, visible eyes and headset; seated working posture.",
-      "animation_plan": "Moving information pulses on actual cable paths; subtle screen lighting. Project labels and real facts added separately.",
+      "animation_plan": "Static humans only. No walking, breathing, head turns, puppet rigs or image distortions. Environmental effects only.",
       "prompt_file": "design/cinematic-v2/prompts/02-intelligence.txt",
       "required": true,
       "status": "missing",
@@ -117,7 +119,8 @@
         0.63,
         0.86
       ],
-      "monitor_bounds": null
+      "monitor_bounds": null,
+      "mood": "Mature cinematic military realism; Monitor-blue and muted green illumination on skull fabric; narrow warm ceiling rim."
     },
     {
       "id": "03-engineering",
@@ -140,7 +143,7 @@
       "camera": "Low three-quarter 35mm camera from a workbench corner. Soap bends toward a rugged laptop, one hand using keyboard, other managing a research cable.",
       "lighting": "Gunmetal surfaces, amber work lamp from left, cold blue equipment LEDs from right.",
       "character_identity": "Soap: recognizable short mohawk, distinct rugged face and engineering work posture; no duplicate body or Price face.",
-      "animation_plan": "Slow equipment illumination, air-vent steam; genuine typing only if dedicated frames exist.",
+      "animation_plan": "Static humans only. No walking, breathing, head turns, puppet rigs or image distortions. Environmental effects only.",
       "prompt_file": "design/cinematic-v2/prompts/03-engineering.txt",
       "required": true,
       "status": "missing",
@@ -153,7 +156,8 @@
         0.63,
         0.86
       ],
-      "monitor_bounds": null
+      "monitor_bounds": null,
+      "mood": "Mature cinematic military realism; Gunmetal surfaces, amber work lamp from left, cold blue equipment LEDs from right."
     },
     {
       "id": "04-road",
@@ -176,7 +180,7 @@
       "camera": "Top-down oblique 40mm view of a large physical satellite reconnaissance display or projection table; terrain is the main subject.",
       "lighting": "Cool screen light with warm lamp reflection in worn frame.",
       "character_identity": "No human required; optional hands at the display edge must be realistic.",
-      "animation_plan": "Subtle moving route indicators added over terrain, not fake satellite video or fabricated coordinates.",
+      "animation_plan": "Static humans only. No walking, breathing, head turns, puppet rigs or image distortions. Environmental effects only.",
       "prompt_file": "design/cinematic-v2/prompts/04-road.txt",
       "required": true,
       "status": "missing",
@@ -189,7 +193,8 @@
         0.63,
         0.86
       ],
-      "monitor_bounds": null
+      "monitor_bounds": null,
+      "mood": "Mature cinematic military realism; Cool screen light with warm lamp reflection in worn frame."
     },
     {
       "id": "05-signals",
@@ -212,7 +217,7 @@
       "camera": "Side-angle 40mm camera: Gaz seated at communications console, with a large nearly front-facing physical monitor occupying the central-left region.",
       "lighting": "Cool blue monitors, restrained green LEDs, dim ceiling practical amber.",
       "character_identity": "Gaz: Black British operator with a distinct face, dark cap, headset, short hair; naturally seated and focused.",
-      "animation_plan": "Real contribution cells and counts inside monitor bounds, signal light on physical hardware, no floating graph across the room.",
+      "animation_plan": "Static humans only. No walking, breathing, head turns, puppet rigs or image distortions. Environmental effects only.",
       "prompt_file": "design/cinematic-v2/prompts/05-signals.txt",
       "required": true,
       "status": "missing",
@@ -230,7 +235,8 @@
         0.2,
         0.65,
         0.69
-      ]
+      ],
+      "mood": "Mature cinematic military realism; Cool blue monitors, restrained green LEDs, dim ceiling practical amber."
     },
     {
       "id": "06-extraction",
@@ -253,7 +259,7 @@
       "camera": "Rear three-quarter 50mm medium shot of Gaz turning toward a satellite communications console. Different pose and camera from signals room.",
       "lighting": "Frost-blue exterior spill from window; amber desk lamp illuminates physical letter and handset.",
       "character_identity": "Gaz: same identity and headset, natural standing/turning communication posture.",
-      "animation_plan": "Local transmission interference on an actual small screen; restrained window snow and steam.",
+      "animation_plan": "Static humans only. No walking, breathing, head turns, puppet rigs or image distortions. Environmental effects only.",
       "prompt_file": "design/cinematic-v2/prompts/06-extraction.txt",
       "required": true,
       "status": "missing",
@@ -266,7 +272,8 @@
         0.63,
         0.86
       ],
-      "monitor_bounds": null
+      "monitor_bounds": null,
+      "mood": "Mature cinematic military realism; Frost-blue exterior spill from window; amber desk lamp illuminates physical letter and handset."
     },
     {
       "id": "07-ceasefire",
@@ -289,7 +296,7 @@
       "camera": "Wide 35mm intimate ensemble interior. Natural mixed seated and standing poses, not a character lineup.",
       "lighting": "Warm fireplace and tree practical lighting; cool snowfall visible through curved exterior window.",
       "character_identity": "Ghost preserves detailed mask and headset; Price has boonie hat and beard; Soap has mohawk; Gaz is distinctly recognizable. Match all earlier identities.",
-      "animation_plan": "Local fireplace illumination, steam, light flicker and window snow. No rotating or bouncing bodies.",
+      "animation_plan": "Static humans only. No walking, breathing, head turns, puppet rigs or image distortions. Environmental effects only.",
       "prompt_file": "design/cinematic-v2/prompts/07-ceasefire.txt",
       "required": true,
       "status": "missing",
@@ -302,7 +309,8 @@
         0.63,
         0.86
       ],
-      "monitor_bounds": null
+      "monitor_bounds": null,
+      "mood": "Mature cinematic military realism; Warm fireplace and tree practical lighting; cool snowfall visible through curved exterior window."
     },
     {
       "id": "08-ghost-reveal",
@@ -325,9 +333,9 @@
       "camera": "85mm close-up / chest-and-head portrait of Ghost, three-quarter angle; detailed eyes and mask dominate the right half.",
       "lighting": "Nearly dark steel corridor; a narrow moving overhead light is to be simulated later from upper left. Cold breath near mouth; faint warm light far behind.",
       "character_identity": "Ghost: highly textured skull-pattern balaclava, detailed fabric and realistic exposed expressive eyes, dark hood and headset.",
-      "animation_plan": "8–15 second local light/mask reveal, light moving across detailed raster face, subtle breath and foreground snow. No full-body opacity substitute.",
+      "animation_plan": "Static humans only. No walking, breathing, head turns, puppet rigs or image distortions. Environmental effects only.",
       "prompt_file": "design/cinematic-v2/prompts/08-ghost-reveal.txt",
-      "required": true,
+      "required": false,
       "status": "missing",
       "reviewed": false,
       "source": null,
@@ -338,23 +346,11 @@
         0.63,
         0.86
       ],
-      "monitor_bounds": null
+      "monitor_bounds": null,
+      "mood": "Mature cinematic military realism; Nearly dark steel corridor; a narrow moving overhead light is to be simulated later from upper left. Cold breath near mouth; faint warm light far behind."
     }
   ],
-  "optional_animation_assets": [
-    {
-      "id": "ghost-head-turn",
-      "frames": "12–24 matching 1536x1024 PNG frames",
-      "requirements": "Same Ghost close-up, camera locked, only 2–4 degree natural head movement. Matched anatomy, light and clothing across all frames.",
-      "prompt": "Use the approved 08-ghost-reveal image as the identity and composition reference. Produce a camera-locked subtle natural head-turn sequence with the same anatomy, skull fabric, headset and lighting. No body sliding or morphology changes.",
-      "fallback": "Use static artwork with environmental light only; do not simulate a head turn by distorting one image."
-    },
-    {
-      "id": "rotor-frames",
-      "frames": "8–16 matching full hero PNG frames",
-      "requirements": "Keep hero identities, camera and landscape locked; rotor variation only.",
-      "prompt": "Use approved 00-hero as a locked reference. Produce matching cinematic frames differing only in the distant helicopter rotor orientation/motion blur and subtle snow. Preserve all faces, poses, architecture and lighting.",
-      "fallback": "Static distant helicopter plus environmental snow; no claim of true rotor animation."
-    }
-  ]
+  "optional_animation_assets": [],
+  "working_content_and_automation_preserved": true,
+  "character_motion_allowed": false
 }

@@ -1,0 +1,143 @@
+{
+  "status": "awaiting_approved_static_raster_art",
+  "draw_placeholder_boxes": false,
+  "current_composition": "clean cinematic environment only",
+  "human_vector_fallback_permitted": false,
+  "slots": [
+    {
+      "asset_id": "00-hero",
+      "section": "Insertion / Ghost A and Price entrance",
+      "character": "Ghost: realistic detailed skull-pattern balaclava, textured dark hood, headset, visible expressive human eyes. Price: recognizable boonie hat, detailed brown beard, weathered commander face.",
+      "mood": "Mature cinematic military realism; Cold moonlight from upper left; warm doorway rim light from right.",
+      "camera_framing": "Eye-level 50mm medium shot; Ghost in right foreground waist-up, Price at entrance in middle distance. Left 42% dark mountain and sky for identity.",
+      "lighting": "Cold moonlight from upper left; warm doorway rim light from right.",
+      "target_dimensions": [
+        2048,
+        1152
+      ],
+      "transparency": false,
+      "prompt": "design/cinematic-v2/prompts/00-hero.txt",
+      "status": "empty; do not insert a vector substitute"
+    },
+    {
+      "asset_id": "01-identity",
+      "section": "Classified identity / Price briefing",
+      "character": "Price: same beard, boonie hat, facial structure and jacket as the hero.",
+      "mood": "Mature cinematic military realism; Overhead amber practical lamp; cool intelligence monitor fill from far left.",
+      "camera_framing": "High three-quarter 35mm view over a physical briefing table. Price is leaning over it, not standing posed; table dominates center and left.",
+      "lighting": "Overhead amber practical lamp; cool intelligence monitor fill from far left.",
+      "target_dimensions": [
+        2048,
+        1024
+      ],
+      "transparency": false,
+      "prompt": "design/cinematic-v2/prompts/01-identity.txt",
+      "status": "empty; do not insert a vector substitute"
+    },
+    {
+      "asset_id": "02-intelligence",
+      "section": "Intelligence operations / Ghost B",
+      "character": "Ghost: same detailed skull fabric, visible eyes and headset; seated working posture.",
+      "mood": "Mature cinematic military realism; Monitor-blue and muted green illumination on skull fabric; narrow warm ceiling rim.",
+      "camera_framing": "Over-the-shoulder 45mm view: Ghost seated or leaning at the right-hand terminals; profile mask visible. Three distinct computing stations in one physical laboratory.",
+      "lighting": "Monitor-blue and muted green illumination on skull fabric; narrow warm ceiling rim.",
+      "target_dimensions": [
+        2048,
+        1152
+      ],
+      "transparency": false,
+      "prompt": "design/cinematic-v2/prompts/02-intelligence.txt",
+      "status": "empty; do not insert a vector substitute"
+    },
+    {
+      "asset_id": "03-engineering",
+      "section": "Engineering loadout / Soap",
+      "character": "Soap: recognizable short mohawk, distinct rugged face and engineering work posture; no duplicate body or Price face.",
+      "mood": "Mature cinematic military realism; Gunmetal surfaces, amber work lamp from left, cold blue equipment LEDs from right.",
+      "camera_framing": "Low three-quarter 35mm camera from a workbench corner. Soap bends toward a rugged laptop, one hand using keyboard, other managing a research cable.",
+      "lighting": "Gunmetal surfaces, amber work lamp from left, cold blue equipment LEDs from right.",
+      "target_dimensions": [
+        2048,
+        1024
+      ],
+      "transparency": false,
+      "prompt": "design/cinematic-v2/prompts/03-engineering.txt",
+      "status": "empty; do not insert a vector substitute"
+    },
+    {
+      "asset_id": "04-road",
+      "section": "The road ahead / reconnaissance terrain",
+      "character": "No human required; optional hands at the display edge must be realistic.",
+      "mood": "Mature cinematic military realism; Cool screen light with warm lamp reflection in worn frame.",
+      "camera_framing": "Top-down oblique 40mm view of a large physical satellite reconnaissance display or projection table; terrain is the main subject.",
+      "lighting": "Cool screen light with warm lamp reflection in worn frame.",
+      "target_dimensions": [
+        2048,
+        1024
+      ],
+      "transparency": false,
+      "prompt": "design/cinematic-v2/prompts/04-road.txt",
+      "status": "empty; do not insert a vector substitute"
+    },
+    {
+      "asset_id": "05-signals",
+      "section": "Signals intelligence / Gaz monitoring",
+      "character": "Gaz: Black British operator with a distinct face, dark cap, headset, short hair; naturally seated and focused.",
+      "mood": "Mature cinematic military realism; Cool blue monitors, restrained green LEDs, dim ceiling practical amber.",
+      "camera_framing": "Side-angle 40mm camera: Gaz seated at communications console, with a large nearly front-facing physical monitor occupying the central-left region.",
+      "lighting": "Cool blue monitors, restrained green LEDs, dim ceiling practical amber.",
+      "target_dimensions": [
+        2048,
+        1152
+      ],
+      "transparency": false,
+      "prompt": "design/cinematic-v2/prompts/05-signals.txt",
+      "status": "empty; do not insert a vector substitute"
+    },
+    {
+      "asset_id": "06-extraction",
+      "section": "Extraction point / Gaz radio",
+      "character": "Gaz: same identity and headset, natural standing/turning communication posture.",
+      "mood": "Mature cinematic military realism; Frost-blue exterior spill from window; amber desk lamp illuminates physical letter and handset.",
+      "camera_framing": "Rear three-quarter 50mm medium shot of Gaz turning toward a satellite communications console. Different pose and camera from signals room.",
+      "lighting": "Frost-blue exterior spill from window; amber desk lamp illuminates physical letter and handset.",
+      "target_dimensions": [
+        2048,
+        1024
+      ],
+      "transparency": false,
+      "prompt": "design/cinematic-v2/prompts/06-extraction.txt",
+      "status": "empty; do not insert a vector substitute"
+    },
+    {
+      "asset_id": "07-ceasefire",
+      "section": "Christmas ceasefire / group / Ghost D",
+      "character": "Ghost preserves detailed mask and headset; Price has boonie hat and beard; Soap has mohawk; Gaz is distinctly recognizable. Match all earlier identities.",
+      "mood": "Mature cinematic military realism; Warm fireplace and tree practical lighting; cool snowfall visible through curved exterior window.",
+      "camera_framing": "Wide 35mm intimate ensemble interior. Natural mixed seated and standing poses, not a character lineup.",
+      "lighting": "Warm fireplace and tree practical lighting; cool snowfall visible through curved exterior window.",
+      "target_dimensions": [
+        2048,
+        1152
+      ],
+      "transparency": false,
+      "prompt": "design/cinematic-v2/prompts/07-ceasefire.txt",
+      "status": "empty; do not insert a vector substitute"
+    },
+    {
+      "asset_id": "08-ghost-reveal",
+      "section": "Signature interlude / Ghost C",
+      "character": "Ghost: highly textured skull-pattern balaclava, detailed fabric and realistic exposed expressive eyes, dark hood and headset.",
+      "mood": "Mature cinematic military realism; Nearly dark steel corridor; a narrow moving overhead light is to be simulated later from upper left. Cold breath near mouth; faint warm light far behind.",
+      "camera_framing": "85mm close-up / chest-and-head portrait of Ghost, three-quarter angle; detailed eyes and mask dominate the right half.",
+      "lighting": "Nearly dark steel corridor; a narrow moving overhead light is to be simulated later from upper left. Cold breath near mouth; faint warm light far behind.",
+      "target_dimensions": [
+        1536,
+        1024
+      ],
+      "transparency": false,
+      "prompt": "design/cinematic-v2/prompts/08-ghost-reveal.txt",
+      "status": "empty; do not insert a vector substitute"
+    }
+  ]
+}

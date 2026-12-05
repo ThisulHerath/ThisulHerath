@@ -5,5 +5,7 @@ Camera/composition: Over-the-shoulder 45mm view: Ghost seated or leaning at the 
 Lighting: Monitor-blue and muted green illumination on skull fabric; narrow warm ceiling rim.
 Character identity: Ghost: same detailed skull fabric, visible eyes and headset; seated working posture.
 Specific scene: Intelligence lab containing a data-processing workstation, a classified digital document archive, and a humanitarian logistics wall map with real terrain imagery. Broad quiet upper-center frosted wall reserved for the three project descriptions. No floating icons or invented numeric readings. Penguin may be small and realistically integrated beside an equipment bench.
-Animation planning (do not draw effects as flat UI): Moving information pulses on actual cable paths; subtle screen lighting. Project labels and real facts added separately.
+Motion rule: STATIC HUMAN ARTWORK ONLY. No movement frames or human rigs. Any later environmental light must preserve the static anatomy.
 Generate one coherent complete scene with characters and environment sharing the same perspective and lighting. No typography.
+
+Priority: static photographic or highly rendered operator artwork; character movement is not required. Reject any cartoon, geometric soldier, repeated upright lineup or pasted-on figure.

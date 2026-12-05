@@ -5,5 +5,7 @@ Camera/composition: Low three-quarter 35mm camera from a workbench corner. Soap 
 Lighting: Gunmetal surfaces, amber work lamp from left, cold blue equipment LEDs from right.
 Character identity: Soap: recognizable short mohawk, distinct rugged face and engineering work posture; no duplicate body or Price face.
 Specific scene: Detailed winter military research workshop. Equipment lockers, believable computing hardware, open rugged laptop, coiled cables and tool storage. Wide plain physical inventory board in upper right for readable technologies. A small natural penguin watches near the workstation. No weapon specs or weapons display.
-Animation planning (do not draw effects as flat UI): Slow equipment illumination, air-vent steam; genuine typing only if dedicated frames exist.
+Motion rule: STATIC HUMAN ARTWORK ONLY. No movement frames or human rigs. Any later environmental light must preserve the static anatomy.
 Generate one coherent complete scene with characters and environment sharing the same perspective and lighting. No typography.
+
+Priority: static photographic or highly rendered operator artwork; character movement is not required. Reject any cartoon, geometric soldier, repeated upright lineup or pasted-on figure.

@@ -1,5 +1,13 @@
 # North Pole Orbital Lab · Christmas 2026
 
+## Active state: clean environment-only fallback
+
+The latest correction removes all procedural human operator drawings, their independent head/arm/body rigs, and the exported `operator-art/*.svg` files. The helicopter, weak blast-door overlay, flat dish, and extra foreground cartoon animals have also been removed from the active campaign renderer. No realistic replacement characters have been claimed. The cinematic bunker artwork, uninterrupted architecture, professional facts, internship availability, links, real stats, contribution history and daily Asia/Colombo countdown remain.
+
+`scripts/tf141_campaign.py` now generates environment-only scenes and contains no human illustration function. Daily updates use that same clean generator, so the removed figures cannot reappear. New operator art must be static raster scene-specific imagery; no human movement is required. Slots and the required mood, camera, lighting, dimensions and transparency are in `assets/frozen-bunker/STATIC-ART-SLOTS.json` and `design/cinematic-v2/manifest.json`. Prompts are in `design/cinematic-v2/prompts/`. The intake pipeline rejects missing, unreviewed or provenance-free artwork rather than falling back to vector people.
+
+Review `.preview/environment-only-desktop.png` and `.preview/environment-only-mobile.png`, or open `.preview/christmas.html`. The older sections below document prior iterations and must not be read as descriptions of currently rendered operator graphics. The cinematic character overhaul remains pending suitable artwork; this release is the explicitly requested cleaner fallback.
+
 ## Current campaign: Task Force 141 — The Frozen Bunker
 
 Rebuild the current campaign with `python scripts/tf141_campaign.py`. The daily updater recognizes `TASK FORCE 141` in the README and selects the campaign generator, preserving the operators during stats refreshes. Static environment artwork is reused; no image-generation API is called during daily updates. Identical scene files are not rewritten. Daily data changes are isolated to the visible telemetry and date-bearing scenes plus the existing text snapshot blocks.

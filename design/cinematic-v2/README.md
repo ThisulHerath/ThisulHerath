@@ -1,5 +1,13 @@
 # Cinematic overhaul — blocked at the artwork quality gate
 
+## Latest correction: remove dolls; static cinematic humans only
+
+The active profile now uses **environment-only compositions**. The procedural Price/Ghost/Soap/Gaz drawing functions, head/arm/body animation code, exported human SVGs and weak helicopter overlay have been removed. All eight desktop and mobile scene assets are regenerated without human substitutes. Existing generated bunker architecture remains, along with the real professional text, data and working updater. This clean fallback is not presented as a completed realistic-operator overhaul.
+
+Human artwork must now be static raster imagery, preferably complete baked scenes with matching anatomy, camera perspective, light and contact shadows. No character movement, frame sequence, breathing, head-turn simulation, puppet rig or sliding cutout is requested. The manifest and prompts carry this updated rule. The close-up Ghost interlude is optional; eight scene-specific complete compositions remain required for the full replacement. Reserved insertion slots are recorded in `assets/frozen-bunker/STATIC-ART-SLOTS.json`; empty placeholder boxes are deliberately not drawn in the profile.
+
+The older statements below about preserving the README entirely describe the previous preparation-only stage. The latest cleanup changes active artwork references and regenerated images while retaining the same information and automation. No changes are pushed automatically.
+
 The working profile has **not** been replaced. The existing README, assets, dynamic updater and Actions workflow are preserved.
 
 The built-in image generator was tested with a complete photorealistic hero composition: Ghost in the foreground, Price at a snow-covered bunker entrance, a distant helicopter, physically consistent lighting, and quiet space for Thisul's identity. It returned an **output moderation block**, so no usable cinematic asset was produced. This is a tool outcome, not a claim that the requested fan-art style is prohibited. No repeated cartoon/vector substitutes were created and no official game artwork was downloaded. The earlier generated bunker environment remains in the working repo but is not evidence that the new realistic operator requirement has been met.
@@ -24,7 +32,7 @@ Required coherent raster scenes:
 
 These are complete compositions; transparency is **not** required. Integrated characters avoid mismatched light, contact shadows or pasted-cutout appearance. PNG is preferred; high-quality JPEG or WebP is accepted. The source must be original generated artwork or appropriately licensed, with its generation/license record. Please provide the images as attachments or a local folder path; a candidate hero can be supplied first to validate the quality before sourcing the whole set.
 
-True head-turn/rotor motion is optional and requires matching camera-locked frames, specified in `optional_animation_assets`. A static scene will not be deformed to fake walking, breathing, rotor movement or complex limb animation. With static artwork, use local environmental lighting, snow, fog and restrained camera movement only. No autoplay audio is planned.
+No human animation frames are needed. `optional_animation_assets` is now empty. Static scene artwork will not be deformed to fake walking, breathing or head movement. Use local environmental lighting, snow, fog and restrained scene-wide camera movement only. No autoplay audio is planned.
 
 ## Prepared intake/render pipeline
 
@@ -37,7 +45,7 @@ python scripts/cinematic_assets.py --import 00-hero --source "C:\Artwork\00-hero
 
 Inspect imported artwork before setting that asset's `reviewed` field to `true` in the manifest. Review recognition, realistic anatomy, textures, shared lighting, grounded shadows, distinct poses, quiet text zones and consistent architecture. Do not mark artwork reviewed merely because file validation passes.
 
-Once all nine scenes pass the artistic gate:
+Once all eight required scenes pass the artistic gate (the additional Ghost close-up is optional):
 
 ```powershell
 python scripts/cinematic_assets.py --build-draft
