@@ -1,11 +1,16 @@
+<!-- THEME: TASK FORCE 141 -->
 <p align="center">
-<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/00-surface-mobile.svg" /><img src="./assets/frozen-bunker/00-surface.svg" width="100%" alt="The Frozen Bunker — 00 surface. Read the accessible text edition below for full details." /></picture><br />
-<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/01-dossier-mobile.svg" /><img src="./assets/frozen-bunker/01-dossier.svg" width="100%" alt="The Frozen Bunker — 01 dossier. Read the accessible text edition below for full details." /></picture><br />
-<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/02-laboratories-mobile.svg" /><img src="./assets/frozen-bunker/02-laboratories.svg" width="100%" alt="The Frozen Bunker — 02 laboratories. Read the accessible text edition below for full details." /></picture><br />
-<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/03-equipment-mobile.svg" /><img src="./assets/frozen-bunker/03-equipment.svg" width="100%" alt="The Frozen Bunker — 03 equipment. Read the accessible text edition below for full details." /></picture><br />
-<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/04-telemetry-mobile.svg" /><img src="./assets/frozen-bunker/04-telemetry.svg" width="100%" alt="The Frozen Bunker — 04 telemetry. Read the accessible text edition below for full details." /></picture><br />
-<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/05-comms-mobile.svg" /><img src="./assets/frozen-bunker/05-comms.svg" width="100%" alt="The Frozen Bunker — 05 comms. Read the accessible text edition below for full details." /></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/00-surface-mobile.svg" /><img src="./assets/frozen-bunker/00-surface.svg" width="100%" alt="Task Force 141 — Frozen Bunker fan-inspired campaign: 00-surface. Essential professional information is available in the text edition below." /></picture><br />
+<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/01-dossier-mobile.svg" /><img src="./assets/frozen-bunker/01-dossier.svg" width="100%" alt="Task Force 141 — Frozen Bunker fan-inspired campaign: 01-dossier. Essential professional information is available in the text edition below." /></picture><br />
+<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/02-laboratories-mobile.svg" /><img src="./assets/frozen-bunker/02-laboratories.svg" width="100%" alt="Task Force 141 — Frozen Bunker fan-inspired campaign: 02-laboratories. Essential professional information is available in the text edition below." /></picture><br />
+<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/03-equipment-mobile.svg" /><img src="./assets/frozen-bunker/03-equipment.svg" width="100%" alt="Task Force 141 — Frozen Bunker fan-inspired campaign: 03-equipment. Essential professional information is available in the text edition below." /></picture><br />
+<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/04-road-ahead-mobile.svg" /><img src="./assets/frozen-bunker/04-road-ahead.svg" width="100%" alt="Task Force 141 — Frozen Bunker fan-inspired campaign: 04-road-ahead. Essential professional information is available in the text edition below." /></picture><br />
+<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/04-telemetry-mobile.svg" /><img src="./assets/frozen-bunker/04-telemetry.svg" width="100%" alt="Task Force 141 — Frozen Bunker fan-inspired campaign: 04-telemetry. Essential professional information is available in the text edition below." /></picture><br />
+<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/06-extraction-mobile.svg" /><img src="./assets/frozen-bunker/06-extraction.svg" width="100%" alt="Task Force 141 — Frozen Bunker fan-inspired campaign: 06-extraction. Essential professional information is available in the text edition below." /></picture><br />
+<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/07-ceasefire-mobile.svg" /><img src="./assets/frozen-bunker/07-ceasefire.svg" width="100%" alt="Task Force 141 — Frozen Bunker fan-inspired campaign: 07-ceasefire. Essential professional information is available in the text edition below." /></picture>
 </p>
+
+**Fan-inspired personal portfolio concept. Not an official Call of Duty, Activision, or Task Force 141 project.**
 
 **PROJECT LABS:** [Telco Customer Churn](https://github.com/ThisulHerath/Telco-Customer-Churn-ML) · [UniVault](https://github.com/ThisulHerath/UNI-VAULT) · [ShareBite LK](https://github.com/ThisulHerath/ShareBite-LK)
 
@@ -31,6 +36,8 @@ I'm especially interested in **large language models (LLMs)**, **retrieval-augme
 I build with **Python** and learn through hands-on experimentation. My **full-stack web and mobile development skills** help me bring AI ideas into usable applications, connecting models and APIs to interfaces people can interact with. My foundations in **Java** support that broader software engineering work.
 
 ### Primary focus: AI/ML · LLMs · RAG · Agentic AI
+
+**Open to internship opportunities in AI/ML and intelligent software applications.**
 
 **Also building: full-stack web and mobile applications.**
 **Open to: AI/ML collaborations and practical intelligent applications.**

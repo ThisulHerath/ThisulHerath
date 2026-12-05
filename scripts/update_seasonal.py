@@ -136,7 +136,10 @@ def main(offline=False):
         from winter_ops import generate
         generate()
     if 'assets/frozen-bunker/' in (ROOT/'README.md').read_text(encoding='utf-8'):
-        from frozen_bunker import generate
+        if 'TASK FORCE 141' in (ROOT/'README.md').read_text(encoding='utf-8'):
+            from tf141_campaign import generate
+        else:
+            from frozen_bunker import generate
         generate()
 
 

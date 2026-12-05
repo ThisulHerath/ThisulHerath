@@ -156,14 +156,18 @@ def generate():
         body+=contents(name,data,h)
         outline=f'M0 0H1200V{h}H0Z'
         if index==0:outline=f'M28 0H1172Q1200 0 1200 28V{h}H0V28Q0 0 28 0Z'
-        if index==5:outline=f'M0 0H1200V{h-28}Q1200 {h} 1172 {h}H28Q0 {h} 0 {h-28}Z'
+        if index==len(SECTIONS)-1:outline=f'M0 0H1200V{h-28}Q1200 {h} 1172 {h}H28Q0 {h} 0 {h-28}Z'
         clipping=f'<defs><clipPath id="outer"><path d="{outline}"/></clipPath></defs>'
         svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{h}" viewBox="0 0 1200 {h}" role="img" aria-labelledby="title desc"><title id="title">The Frozen Bunker / {name}</title><desc id="desc">Original cinematic cutaway architecture with animated physical equipment. Full professional text and working links are in the README text edition.</desc>{defs}{clipping}<style>{STYLE}</style><g clip-path="url(#outer)">{body}</g></svg>'
-        (OUT/f'{name}.svg').write_text(svg,encoding='utf-8')
+        destination=OUT/f'{name}.svg'
+        if not destination.exists() or destination.read_text(encoding='utf-8')!=svg:
+            destination.write_text(svg,encoding='utf-8')
         # Preserve the scene geometry at half-width, but keep the type full-size.
         # This provides a genuinely readable narrow edition without site CSS.
         texts=re.findall(r'<text\b[^>]*>.*?</text>',body,flags=re.S)
         graphics=re.sub(r'<text\b[^>]*>.*?</text>','',body,flags=re.S)
+        # Counter horizontal scene compression for anatomically proportioned operators.
+        graphics=re.sub(r'(data-operator="[^"]+" transform="translate\()([\d.]+)( [\d.]+\) scale\()([\d.]+)(\)")',lambda m:m[1]+str(float(m[2])-40)+m[3]+f'{float(m[4])*1.6:g} {float(m[4]):g}'+m[5],graphics)
         mobile_text=[]
         for node in texts:
             node=re.sub(r'x="([\d.]+)"',lambda m:f'x="{float(m[1])/2:g}"',node,count=1)
@@ -171,12 +175,16 @@ def generate():
             if name=='04-telemetry':
                 node=node.replace('Jupyter Notebook /','Notebook /').replace('JavaScript /','JS /').replace('TypeScript /','TS /')
                 node=node.replace('font-size="16"','font-size="13"').replace('font-size="12"','font-size="10"').replace('font-size="11"','font-size="9"')
+            if name=='04-road-ahead':
+                node=node.replace('LLMs / RAG / AGENTS','LLMs / RAG').replace('CURRENT EXPLORATION','EXPLORING AGENTS')
             mobile_text.append(node)
         mobbody=f'<g transform="scale(.5 1)">{graphics}</g>'+''.join(mobile_text)
         mobclip=f'<defs><clipPath id="mobileOuter"><path d="{outline}" transform="scale(.5 1)"/></clipPath></defs>'
         mob=f'<svg xmlns="http://www.w3.org/2000/svg" width="600" height="{h}" viewBox="0 0 600 {h}" role="img" aria-labelledby="title desc"><title id="title">The Frozen Bunker narrow edition / {name}</title><desc id="desc">Readable portrait edition; full selectable professional text follows.</desc>{defs}{mobclip}<style>{STYLE}</style><g clip-path="url(#mobileOuter)">{mobbody}</g></svg>'
-        (OUT/f'{name}-mobile.svg').write_text(mob,encoding='utf-8')
-    print('Built six connected Frozen Bunker floors from snapshot',data['updated_at'])
+        destination=OUT/f'{name}-mobile.svg'
+        if not destination.exists() or destination.read_text(encoding='utf-8')!=mob:
+            destination.write_text(mob,encoding='utf-8')
+    print('Built',len(SECTIONS),'connected Frozen Bunker scenes from snapshot',data['updated_at'])
 
 
 if __name__=='__main__':generate()
