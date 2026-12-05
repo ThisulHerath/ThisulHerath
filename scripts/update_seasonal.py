@@ -135,6 +135,9 @@ def main(offline=False):
     if 'assets/winter-ops/dossier.svg' in (ROOT/'README.md').read_text(encoding='utf-8'):
         from winter_ops import generate
         generate()
+    if 'assets/frozen-bunker/' in (ROOT/'README.md').read_text(encoding='utf-8'):
+        from frozen_bunker import generate
+        generate()
 
 
 if __name__=='__main__':

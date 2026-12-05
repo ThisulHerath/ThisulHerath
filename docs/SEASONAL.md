@@ -1,5 +1,17 @@
 # North Pole Orbital Lab · Christmas 2026
 
+## Current edition: The Frozen Bunker
+
+The README now travels through a continuous mountain bunker, using six modular SVGs in `assets/frozen-bunker/`. Each has an independent readable mobile edition. Adjacent floors share shaft, cable and structural coordinates. `scripts/frozen_bunker.py` owns the room layout, data typography and animations; the generated supporting architecture and exact prompt are recorded in `assets/frozen-bunker/ARTWORK.txt`. The original PNG and compressed runtime JPEG are stored locally. Each SVG embeds that JPEG, so GitHub need not resolve external image references inside the SVG.
+
+Rebuild with `python scripts/frozen_bunker.py`, then `python scripts/preview_profile.py`. Open `.preview/christmas.html`. The existing daily updater regenerates all bunker floors after refreshing real data and the Colombo countdown. No additional secret or image-generation call is used by the daily workflow. Older orbital and tactical assets remain archived.
+
+The lift and doors use native SVG SMIL timing. Environmental signals, lights, searchlights, steam, snow, footprints, fox and ornaments use self-contained CSS animation. Different images may start a few milliseconds apart depending on download and browser scheduling; the shaft geometry remains aligned. Reduced-motion mode hides the moving lift, searchlights, steam and snow and pauses CSS effects. PNG static floor editions in `assets/frozen-bunker/stills/` are the most portable fallback. GitHub and third-party viewers can pause or cache SVG animations; local embedded-image tests are not a published-profile test.
+
+The illustrated floor images are not clickable internally in GitHub. Working repository and contact destinations are below the connected world, and the expandable Markdown edition keeps the full biography, project descriptions, technologies and live-data definitions selectable. The preview shows a continuous seam-free stack; GitHub can introduce a small baseline gap around inline images. No custom page CSS is assumed by the README.
+
+Before/after review images: `.preview/frozen-before/desktop.png`, `.preview/frozen-after-desktop.png`, `.preview/frozen-after-mobile.png`. Nothing in the authoring scripts commits or pushes changes.
+
 ## Current compact edition: Winter Ops
 
 The current README uses the **Winter Ops** tactical Christmas redesign. This is original Call of Duty-inspired graphic design, without game logos or extracted game assets. Its palette, condensed typography, radar, animated signals, gift crates and snow are defined in `scripts/winter_ops.py`. Rebuild it using `python scripts/winter_ops.py`; `update_seasonal.py` also rebuilds it after collecting daily data. The prior North Pole assets remain available.

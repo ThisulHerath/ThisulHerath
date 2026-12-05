@@ -13,4 +13,7 @@ if __name__=='__main__':
     if 'assets/winter-ops/dossier.svg' in (ROOT/'README.md').read_text(encoding='utf-8'):
         from winter_ops import generate as tactical_generate
         tactical_generate()
+    if 'assets/frozen-bunker/' in (ROOT/'README.md').read_text(encoding='utf-8'):
+        from frozen_bunker import generate as bunker_generate
+        bunker_generate()
     print('Built',args.theme,'artwork. README content is managed separately.')

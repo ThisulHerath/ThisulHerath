@@ -39,6 +39,7 @@ jobs:
           git add assets/stats assets/christmas/countdown.svg assets/christmas/countdown-day.svg
           git add README.md
           git add assets/winter-ops
+          git add assets/frozen-bunker
           if ! git diff --staged --quiet; then
             git commit -m "Refresh orbital profile telemetry"
             git pull --rebase origin main

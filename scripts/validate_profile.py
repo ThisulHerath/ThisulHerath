@@ -18,11 +18,14 @@ def main():
     local+=re.findall(r'\]\((\./[^)]+)\)',readme)
     for ref in local:assert (ROOT/ref).exists(),ref
     assert not re.search(r'<(?:script|iframe|canvas)\b|\bonclick=',readme)
-    for folder in ['christmas','projects','stats','characters','winter-ops']:
+    for folder in ['christmas','projects','stats','characters','winter-ops','frozen-bunker']:
         for src in (ROOT/'assets'/folder).glob('*.svg'):
             svg=ET.parse(src).getroot()
             for node in svg.iter():
-                assert node.tag.split('}')[-1] not in ['script','foreignObject','image']
+                tag=node.tag.split('}')[-1]
+                assert tag not in ['script','foreignObject']
+                if tag=='image':
+                    assert folder=='frozen-bunker' and node.get('href','').startswith('data:image/jpeg;base64,')
             assert len(svg.findall('{http://www.w3.org/2000/svg}title'))==1
     for src in (ROOT/'scripts').glob('*.py'):ast.parse(src.read_text(encoding='utf-8-sig'))
     for src in (ROOT/'.github/workflows').glob('*.yml'):

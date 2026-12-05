@@ -1,9 +1,13 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/winter-ops/dossier-mobile.svg" />
-  <img src="./assets/winter-ops/dossier.svg" width="100%" alt="Thisul Herath — Winter Ops, Christmas 2026. A compact tactical dossier focused on AI/ML, LLMs, RAG and agentic AI, with projects, technologies, real GitHub stats and contact details. Read the accessible text edition below." />
-</picture>
+<p align="center">
+<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/00-surface-mobile.svg" /><img src="./assets/frozen-bunker/00-surface.svg" width="100%" alt="The Frozen Bunker — 00 surface. Read the accessible text edition below for full details." /></picture><br />
+<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/01-dossier-mobile.svg" /><img src="./assets/frozen-bunker/01-dossier.svg" width="100%" alt="The Frozen Bunker — 01 dossier. Read the accessible text edition below for full details." /></picture><br />
+<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/02-laboratories-mobile.svg" /><img src="./assets/frozen-bunker/02-laboratories.svg" width="100%" alt="The Frozen Bunker — 02 laboratories. Read the accessible text edition below for full details." /></picture><br />
+<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/03-equipment-mobile.svg" /><img src="./assets/frozen-bunker/03-equipment.svg" width="100%" alt="The Frozen Bunker — 03 equipment. Read the accessible text edition below for full details." /></picture><br />
+<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/04-telemetry-mobile.svg" /><img src="./assets/frozen-bunker/04-telemetry.svg" width="100%" alt="The Frozen Bunker — 04 telemetry. Read the accessible text edition below for full details." /></picture><br />
+<picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/05-comms-mobile.svg" /><img src="./assets/frozen-bunker/05-comms.svg" width="100%" alt="The Frozen Bunker — 05 comms. Read the accessible text edition below for full details." /></picture>
+</p>
 
-**PROJECTS:** [Telco Churn](https://github.com/ThisulHerath/Telco-Customer-Churn-ML) · [UniVault](https://github.com/ThisulHerath/UNI-VAULT) · [ShareBite LK](https://github.com/ThisulHerath/ShareBite-LK) · [All repositories](https://github.com/ThisulHerath?tab=repositories)
+**PROJECT LABS:** [Telco Customer Churn](https://github.com/ThisulHerath/Telco-Customer-Churn-ML) · [UniVault](https://github.com/ThisulHerath/UNI-VAULT) · [ShareBite LK](https://github.com/ThisulHerath/ShareBite-LK)
 
 **COMMS:** [Portfolio](https://portfolio-lemon-two-47.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/thisul/) · [Kaggle](https://kaggle.com/thisulherath) · [Email](mailto:thisulh@gmail.com) · [Instagram](https://www.instagram.com/_thisul_herath)
 
@@ -80,5 +84,7 @@ Activity uses the public [GitHub calendar](https://github.com/ThisulHerath). The
 **Have a curious problem? Let's build something useful.**
 
 [LinkedIn](https://www.linkedin.com/in/thisul/) · [Email — thisulh@gmail.com](mailto:thisulh@gmail.com) · [Portfolio](https://portfolio-lemon-two-47.vercel.app/) · [Instagram](https://www.instagram.com/_thisul_herath) · [Kaggle](https://kaggle.com/thisulherath)
+
+[Static floor images](./assets/frozen-bunker/stills/) · [Theme and update guide](./docs/SEASONAL.md)
 
 </details>
