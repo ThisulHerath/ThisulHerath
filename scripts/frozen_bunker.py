@@ -9,6 +9,7 @@ from textwrap import wrap
 from datetime import date,datetime,timedelta,timezone
 from random import Random
 import base64,json,re,xml.etree.ElementTree as ET
+from bunker_typography import outline_text
 
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'assets/frozen-bunker'
@@ -159,6 +160,7 @@ def generate():
         if index==len(SECTIONS)-1:outline=f'M0 0H1200V{h-28}Q1200 {h} 1172 {h}H28Q0 {h} 0 {h-28}Z'
         clipping=f'<defs><clipPath id="outer"><path d="{outline}"/></clipPath></defs>'
         svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="{h}" viewBox="0 0 1200 {h}" role="img" aria-labelledby="title desc"><title id="title">The Frozen Bunker / {name}</title><desc id="desc">Original cinematic cutaway architecture with animated physical equipment. Full professional text and working links are in the README text edition.</desc>{defs}{clipping}<style>{STYLE}</style><g clip-path="url(#outer)">{body}</g></svg>'
+        svg=outline_text(svg,1200)
         destination=OUT/f'{name}.svg'
         if not destination.exists() or destination.read_text(encoding='utf-8')!=svg:
             destination.write_text(svg,encoding='utf-8')
@@ -179,6 +181,7 @@ def generate():
         mobbody=f'<g transform="scale(.5 1)">{graphics}</g>'+''.join(mobile_text)
         mobclip=f'<defs><clipPath id="mobileOuter"><path d="{outline}" transform="scale(.5 1)"/></clipPath></defs>'
         mob=f'<svg xmlns="http://www.w3.org/2000/svg" width="600" height="{h}" viewBox="0 0 600 {h}" role="img" aria-labelledby="title desc"><title id="title">The Frozen Bunker narrow edition / {name}</title><desc id="desc">Readable portrait edition; full selectable professional text follows.</desc>{defs}{mobclip}<style>{STYLE}</style><g clip-path="url(#mobileOuter)">{mobbody}</g></svg>'
+        mob=outline_text(mob,600)
         destination=OUT/f'{name}-mobile.svg'
         if not destination.exists() or destination.read_text(encoding='utf-8')!=mob:
             destination.write_text(mob,encoding='utf-8')

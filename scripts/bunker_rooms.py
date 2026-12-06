@@ -8,6 +8,8 @@ from html import escape
 from textwrap import wrap
 from datetime import date,timedelta
 import base64,json,re
+from bunker_typography import outline_text
+from contribution_streak import snapshot_streaks
 
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'assets/frozen-bunker'
 WHITE,BLUE,AMBER,SUB='#EDF4F6','#9FCCD9','#E0B16A','#C0C9CD'
@@ -83,15 +85,22 @@ def text_layer(name,data,mobile=False):
         for i,(lang,count) in enumerate(langs):
             if mobile:lang=lang.replace('JavaScript','JS').replace('TypeScript','TS').replace('Jupyter Notebook','Notebook')
             b+=txt(x+(i%3)*(170 if mobile else 274),177+(i//3)*26,f'{lang} / {count}',13 if mobile else 17,WHITE)
-        b+=txt(x,236,'Original public repo counts / not code percentages',12,SUB)
-        b+=txt(x,270,f'{sum(d["count"] for d in data["days"]):,} CONTRIBUTIONS / DISPLAYED PUBLIC CALENDAR',14 if mobile else 18,AMBER,True)
+        b+=txt(x,229,'Original public repo counts / not code percentages',12,SUB)
+        streak=snapshot_streaks(data)
+        # Compact physical monitor readout; the calendar keeps its original size.
+        for i,(label,value) in enumerate([('CURRENT STREAK',streak['current']),('BEST IN CALENDAR',streak['best'])]):
+            sx=x+i*(245 if mobile else 440)
+            b+=txt(sx,262,label,12,BLUE,True)
+            b+=txt(sx+112 if mobile else sx+173,263,f'{value} DAYS',24,AMBER,True)
+        b+=path(f'M{x} 273H{x+(470 if mobile else 820)}',BLUE,.7,'signal')
+        b+=txt(x,296,f'{sum(d["count"] for d in data["days"]):,} CONTRIBUTIONS / DISPLAYED PUBLIC CALENDAR',14 if mobile else 18,AMBER,True)
         start=date.fromisoformat(data['days'][0]['date']);start-=timedelta(days=(start.weekday()+1)%7)
         pitch=8.8 if mobile else 15.8
         for d in data['days']:
-            n=(date.fromisoformat(d['date'])-start).days;cx=x+(n//7)*pitch;cy=292+(n%7)*(13 if mobile else 17)
+            n=(date.fromisoformat(d['date'])-start).days;cx=x+(n//7)*pitch;cy=311+(n%7)*(13 if mobile else 17)
             b+=f'<g><title>{d["date"]}: {d["count"]} contributions</title><rect x="{cx}" y="{cy}" width="{pitch-2}" height="{10 if mobile else 13}" rx="1" fill="{["#152832","#355462","#5B858C","#97B6AC","#D9E3CF"][d["level"]]}"/></g>'
-        b+=txt(x,440,'One square = one day / GitHub intensity: low → high',11,SUB)
-        b+=txt(x,464,data['days'][0]['date']+' → '+data['days'][-1]['date'],12,SUB)
+        b+=txt(x,443,'DAILY CONTRIBUTION STREAK / refreshed with the public calendar',11,SUB)
+        b+=txt(x,465,data['days'][0]['date']+' → '+data['days'][-1]['date']+' / one square = one day',12,SUB)
         b+=txt(x,490,'SNAPSHOT '+data['updated_at'][:16].replace('T',' ')+' UTC',11,SUB)
     elif name=='06-extraction':
         b+=title('06','Establish contact',65,44)
@@ -136,6 +145,7 @@ def generate():
             clipping=f'<rect width="{w}" height="{h}" rx="0"/>'
             if name=='07-ceasefire':clipping=f'<path d="M0 0H{w}V{h-22}Q{w} {h} {w-22} {h}H22Q0 {h} 0 {h-22}Z"/>'
             svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc"><title id="title">Frozen Bunker / {plate}</title><desc id="desc">A distinct original cinematic environment with real professional content. No procedural human figures. Full text and working links follow the facility.</desc><defs><linearGradient id="shade" x1="{x1}" x2="{x2}"><stop stop-color="#08111A" stop-opacity=".92"/><stop offset=".55" stop-color="#08111A" stop-opacity=".72"/><stop offset="1" stop-color="#08111A" stop-opacity=".08"/></linearGradient><clipPath id="frame">{clipping}</clipPath></defs>{STYLE}<g clip-path="url(#frame)">{body}</g></svg>'
+            svg=outline_text(svg,w)
             dest=OUT/(name+('-mobile' if mobile else '')+'.svg')
             if not dest.exists() or dest.read_text(encoding='utf-8')!=svg:dest.write_text(svg,encoding='utf-8')
     print('Built seven distinct cinematic lower locations; approved hero untouched.')

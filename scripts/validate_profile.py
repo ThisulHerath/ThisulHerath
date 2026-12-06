@@ -10,6 +10,7 @@ import yaml
 
 from north_pole import ROOT
 from update_seasonal import countdown, COLOMBO, CalendarParser
+from contribution_streak import streaks
 
 
 def main():
@@ -37,6 +38,14 @@ def main():
         assert countdown(date(2026,12,25))[1].startswith('Merry Christmas!')
         assert countdown(date(2026,12,26))[0]==364
     assert datetime.fromisoformat('2026-12-24T18:30:00+00:00').astimezone(COLOMBO).date()==date(2026,12,25)
+    sample=[{'date':f'2026-12-{day:02d}','count':count}
+            for day,count in [(1,1),(2,2),(3,3),(4,0),(5,1),(6,2),(7,0)]]
+    assert streaks(sample,date(2026,12,7))=={'current':2,'best':3,'start':'2026-12-05','end':'2026-12-06','as_of':'2026-12-07'}
+    assert streaks(sample,date(2026,12,6))['current']==2
+    assert streaks(sample,date(2026,12,8))['current']==0
+    assert streaks([sample[0],sample[2]],date(2026,12,3))['best']==1
+    assert streaks([],date(2026,12,7))['current']==0
+    assert streaks(sample,date(2026,12,2))['best']==2
     data=json.loads((ROOT/'assets/stats/public-snapshot.json').read_text())
     days=data['days']
     assert len(set(d['date'] for d in days))==len(days)
@@ -46,7 +55,7 @@ def main():
         assert (d['count']==0)==(d['level']==0)
     calendar=(ROOT/'assets/stats/contribution-village.svg').read_text()
     for d in days:assert f'{d["date"]}: {d["count"]} contributions' in calendar
-    print(f'PASS: {len(local)} local paths; SVG, Python and workflow syntax; countdown year/day/timezone boundaries; {len(days)} real calendar days preserved.')
+    print(f'PASS: {len(local)} local paths; SVG, Python and workflow syntax; countdown boundaries; current/best streaks, incomplete day, gaps, stale dates; {len(days)} real calendar days preserved.')
 
 
 if __name__=='__main__':main()

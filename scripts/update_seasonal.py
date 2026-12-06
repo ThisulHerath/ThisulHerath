@@ -10,6 +10,7 @@ from urllib.request import Request, urlopen
 from north_pole import (ROOT, write, header, t, r, path, circ, pip, orbit_robot,
                         rudy, tree, snow, PINE, NAVY, MINT, GOLD, SNOW, MUTED, LINE)
 from update_telemetry import get
+from contribution_streak import snapshot_streaks
 
 CACHE = ROOT/'assets/stats/public-snapshot.json'
 COLOMBO = timezone(timedelta(hours=5,minutes=30), 'Asia/Colombo')
@@ -126,8 +127,10 @@ def main(offline=False):
     if readme.exists():
         content=readme.read_text(encoding='utf-8')
         today=datetime.now(COLOMBO).date()
+        streak=snapshot_streaks(data)
         texts={'countdown':f'{message} · Asia/Colombo · snapshot {today}.',
                'telemetry':f'**{data["public_repositories"]} public repositories · {data["stars_original_repos"]} stars on original public repos · {data["followers"]} followers · {sum(d["count"] for d in data["days"]):,} contributions in the displayed calendar.** Snapshot: {data["updated_at"][:16].replace("T"," ")} UTC.'}
+        texts['telemetry']+=f'\n\n**Current contribution streak: {streak["current"]} days · Best in the displayed calendar: {streak["best"]} days.** As of {streak["as_of"]} (Asia/Colombo). Today may still be in progress; contributions include more than commits.'
         for key,text in texts.items():
             content=re.sub(f'(<!-- {key}:start -->).*?(<!-- {key}:end -->)',lambda m:m[1]+'\n'+text+'\n'+m[2],content,flags=re.S)
         readme.write_text(content,encoding='utf-8')

@@ -1,3 +1,19 @@
+# Tactical Christmas typography and streaks
+
+Active scenes use Black Ops One stencil headings, Rajdhani technical body text,
+and Cinzel Christmas accents. Unmodified font sources and their OFL licenses are
+in `assets/fonts`. Install `scripts/requirements-render.txt` before regenerating.
+`bunker_typography.py` converts the final desktop/mobile text into vector outlines
+so GitHub image rendering does not require font downloads. Accessible labels and
+the README text edition retain the words.
+
+Signals intelligence now includes current daily contribution streak and best
+streak in the displayed public calendar. Both use exact daily counts, dated to
+the snapshot in Asia/Colombo. A zero on the day still in progress preserves a
+streak ending yesterday; gaps and older inactive days break it. This measures
+GitHub contributions, which include activity beyond commits, and updates with
+the existing daily workflow.
+
 # North Pole Orbital Lab · Christmas 2026
 
 ## Active lower-floor redesign: distinct campaign locations
