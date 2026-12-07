@@ -10,7 +10,8 @@ import yaml
 
 from north_pole import ROOT
 from update_seasonal import countdown, COLOMBO, CalendarParser
-from contribution_streak import streaks
+from contribution_streak import streaks, snapshot_commit_streaks
+from commit_activity import daily_commits, fetch_commit_activity
 
 
 def main():
@@ -46,6 +47,25 @@ def main():
     assert streaks([sample[0],sample[2]],date(2026,12,3))['best']==1
     assert streaks([],date(2026,12,7))['current']==0
     assert streaks(sample,date(2026,12,2))['best']==2
+    def commit(sha,authored):
+        return {'sha':sha,'commit':{'author':{'date':authored},'committer':{'date':'2026-11-01T00:00:00Z'}}}
+    same=commit('same','2026-12-06T19:00:00Z')
+    grouped=daily_commits([same,same,commit('earlier','2026-12-06T00:01:00Z'),commit('future','2026-12-08T00:01:00Z')],date(2026,12,6),date(2026,12,7))
+    assert grouped==[{'date':'2026-12-06','count':1},{'date':'2026-12-07','count':1}]
+    assert snapshot_commit_streaks({'updated_at':'2026-12-06T19:00:00Z','days':sample}) is None
+    # A second search page must contribute; an empty or partial page must fail.
+    items=[commit(str(n),'2026-12-06T19:00:00Z') for n in range(101)]
+    pages=iter([{'total_count':101,'incomplete_results':False,'items':items[:100]},
+                {'total_count':101,'incomplete_results':False,'items':items[100:]}])
+    committed=fetch_commit_activity(date(2026,12,7),getter=lambda _:next(pages))
+    assert committed['total_commits']==101 and len(committed['days'])==365
+    bad_pages=iter([{'total_count':101,'items':items[:100]}, {'total_count':101,'items':[]}])
+    try:
+        fetch_commit_activity(date(2026,12,7),getter=lambda _:next(bad_pages))
+    except ValueError:
+        pass
+    else:
+        raise AssertionError('Partial commit search must not publish a false streak')
     data=json.loads((ROOT/'assets/stats/public-snapshot.json').read_text())
     days=data['days']
     assert len(set(d['date'] for d in days))==len(days)
@@ -55,7 +75,17 @@ def main():
         assert (d['count']==0)==(d['level']==0)
     calendar=(ROOT/'assets/stats/contribution-village.svg').read_text()
     for d in days:assert f'{d["date"]}: {d["count"]} contributions' in calendar
-    print(f'PASS: {len(local)} local paths; SVG, Python and workflow syntax; countdown boundaries; current/best streaks, incomplete day, gaps, stale dates; {len(days)} real calendar days preserved.')
+    if 'commits' in data:
+        commit_days=data['commits']['days']
+        assert len(commit_days)==365 and len({d['date'] for d in commit_days})==365
+        assert all(isinstance(d['count'],int) and d['count']>=0 for d in commit_days)
+        assert sum(d['count'] for d in commit_days)==data['commits']['total_commits']
+        assert 'Current commit streak:' in readme
+        for name in ['00-surface','04-telemetry']:
+            for suffix in ['', '-mobile']:
+                svg=(ROOT/'assets/frozen-bunker'/f'{name}{suffix}.svg').read_text()
+                assert 'COMMIT STREAK' in svg
+    print(f'PASS: {len(local)} local paths; SVG, Python and workflow syntax; countdown boundaries; streak gaps and stale dates; authored commit timezone, SHA deduplication, pagination and partial-result rejection; {len(days)} real calendar days preserved.')
 
 
 if __name__=='__main__':main()

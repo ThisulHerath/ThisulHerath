@@ -1,4 +1,4 @@
-"""Daily contribution streaks from the public calendar, not commit totals."""
+"""Daily streak helpers for separate public contribution and commit calendars."""
 from datetime import date, datetime, timedelta, timezone
 
 COLOMBO = timezone(timedelta(hours=5, minutes=30))
@@ -29,3 +29,11 @@ def snapshot_streaks(data):
     # The label and results always share the same snapshot, including offline builds.
     as_of = datetime.fromisoformat(data['updated_at']).astimezone(COLOMBO).date()
     return streaks(data['days'], as_of)
+
+
+def snapshot_commit_streaks(data):
+    """Unavailable on older caches; never relabel contributions as commits."""
+    if 'commits' not in data:
+        return None
+    as_of = datetime.fromisoformat(data['updated_at']).astimezone(COLOMBO).date()
+    return streaks(data['commits']['days'], as_of)

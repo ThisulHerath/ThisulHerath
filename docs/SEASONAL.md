@@ -1,5 +1,18 @@
 # Tactical Christmas typography and streaks
 
+The opening banner and signals monitor show a separate **commit-only streak**.
+The daily updater searches GitHub for `author:ThisulHerath is:public`, paginates
+all results (splitting date ranges beyond the 1,000-result limit), deduplicates
+SHAs and groups author timestamps into Asia/Colombo dates. The tracked window
+is the 365 days ending at the snapshot. Current and best streaks share the
+existing unfinished-day rule. Private activity is outside this public display.
+GitHub commit search covers default branches; see [GitHub's commit search scope](https://docs.github.com/en/search-github/searching-on-github/searching-commits).
+Incomplete searches fail before replacing the previous snapshot. The source,
+daily commit counts, window, and timezone are saved under `commits` in
+`assets/stats/public-snapshot.json`. Older offline caches keep their explicit
+contribution label until refreshed. The public contribution calendar and its
+separate streak remain available in the accessible text edition.
+
 Active scenes use Black Ops One stencil headings, Rajdhani technical body text,
 and Cinzel Christmas accents. Unmodified font sources and their OFL licenses are
 in `assets/fonts`. Install `scripts/requirements-render.txt` before regenerating.

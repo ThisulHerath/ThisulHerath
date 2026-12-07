@@ -10,6 +10,10 @@
 <picture><source media="(max-width: 600px)" srcset="./assets/frozen-bunker/07-ceasefire-mobile.svg" /><img src="./assets/frozen-bunker/07-ceasefire.svg" width="100%" alt="Task Force 141 — Frozen Bunker fan-inspired campaign: 07-ceasefire. Essential professional information is available in the text edition below." /></picture>
 </p>
 
+<!-- commit-streak:start -->
+**Current commit streak: 15 days · Best in the tracked year: 15 days.** 2026-11-23 → 2026-12-07 · Asia/Colombo · as of 2026-12-07. [Public authored commits](https://github.com/search?q=author%3AThisulHerath+is%3Apublic+author-date%3A2025-12-07..2026-12-08&type=commits) on default branches; refreshed daily.
+<!-- commit-streak:end -->
+
 **Visual status:** environment-only edition. All vector operator figures have been removed. Static cinematic operator scenes are pending suitable artwork; [asset requirements](./design/cinematic-v2/README.md).
 
 **Fan-inspired personal portfolio concept. Not an official Call of Duty, Activision, or Task Force 141 project.**
@@ -85,9 +89,9 @@ Java foundations → Python and machine learning → Web and mobile development 
 Activity uses the public [GitHub calendar](https://github.com/ThisulHerath). The language chart counts original public repositories by primary language; it is not a percentage of code.
 
 <!-- telemetry:start -->
-**29 public repositories · 4 stars on original public repos · 9 followers · 491 contributions in the displayed calendar.** Snapshot: 2026-12-06 19:16 UTC.
+**29 public repositories · 4 stars on original public repos · 9 followers · 492 contributions in the displayed calendar.** Snapshot: 2026-12-07 08:11 UTC.
 
-**Current contribution streak: 17 days · Best in the displayed calendar: 17 days.** As of 2026-12-07 (Asia/Colombo). Today may still be in progress; contributions include more than commits.
+**Current contribution streak: 18 days · Best in the displayed calendar: 18 days.** As of 2026-12-07 (Asia/Colombo). Today may still be in progress; contributions include more than commits.
 <!-- telemetry:end -->
 
 ## Letters to the Research Station

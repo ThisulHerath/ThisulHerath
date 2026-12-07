@@ -10,7 +10,8 @@ from urllib.request import Request, urlopen
 from north_pole import (ROOT, write, header, t, r, path, circ, pip, orbit_robot,
                         rudy, tree, snow, PINE, NAVY, MINT, GOLD, SNOW, MUTED, LINE)
 from update_telemetry import get
-from contribution_streak import snapshot_streaks
+from contribution_streak import snapshot_streaks, snapshot_commit_streaks
+from commit_activity import fetch_commit_activity
 
 CACHE = ROOT/'assets/stats/public-snapshot.json'
 COLOMBO = timezone(timedelta(hours=5,minutes=30), 'Asia/Colombo')
@@ -58,11 +59,13 @@ def fetch():
         parser=CalendarParser();parser.feed(response.read().decode())
     from collections import Counter
     original=[r for r in repos if not r['fork']]
-    return {'updated_at':datetime.now(timezone.utc).isoformat(),
-            'sources':['https://api.github.com/users/ThisulHerath','https://api.github.com/users/ThisulHerath/repos','https://github.com/users/ThisulHerath/contributions'],
+    captured=datetime.now(timezone.utc)
+    commits=fetch_commit_activity(captured.astimezone(COLOMBO).date())
+    return {'updated_at':captured.isoformat(),
+            'sources':['https://api.github.com/users/ThisulHerath','https://api.github.com/users/ThisulHerath/repos','https://github.com/users/ThisulHerath/contributions',commits['source']],
             'public_repositories':profile['public_repos'],'stars_original_repos':sum(r['stargazers_count'] for r in original),
             'followers':profile['followers'],'languages':dict(Counter(r['language'] for r in original if r['language'])),
-            'days':parser.days()}
+            'days':parser.days(),'commits':commits}
 
 
 def countdown(today=None):
@@ -131,6 +134,11 @@ def main(offline=False):
         texts={'countdown':f'{message} · Asia/Colombo · snapshot {today}.',
                'telemetry':f'**{data["public_repositories"]} public repositories · {data["stars_original_repos"]} stars on original public repos · {data["followers"]} followers · {sum(d["count"] for d in data["days"]):,} contributions in the displayed calendar.** Snapshot: {data["updated_at"][:16].replace("T"," ")} UTC.'}
         texts['telemetry']+=f'\n\n**Current contribution streak: {streak["current"]} days · Best in the displayed calendar: {streak["best"]} days.** As of {streak["as_of"]} (Asia/Colombo). Today may still be in progress; contributions include more than commits.'
+        commit_streak=snapshot_commit_streaks(data)
+        if commit_streak:
+            commit_line=f'**Current commit streak: {commit_streak["current"]} days · Best in the tracked year: {commit_streak["best"]} days.**'
+            interval=f'{commit_streak["start"]} → {commit_streak["end"]}' if commit_streak['current'] else 'No active commit streak'
+            texts['commit-streak']=commit_line+f' {interval} · Asia/Colombo · as of {commit_streak["as_of"]}. [Public authored commits]({data["commits"]["source"]}) on default branches; refreshed daily.'
         for key,text in texts.items():
             content=re.sub(f'(<!-- {key}:start -->).*?(<!-- {key}:end -->)',lambda m:m[1]+'\n'+text+'\n'+m[2],content,flags=re.S)
         readme.write_text(content,encoding='utf-8')

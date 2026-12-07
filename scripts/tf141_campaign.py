@@ -5,6 +5,7 @@ Daily rebuilds reuse all raster assets and only save SVG files whose bytes chang
 """
 import frozen_bunker as bunker
 from frozen_bunker import t,p,path,rect,circle,ICE,WHITE,AMBER,MUTED
+from contribution_streak import snapshot_commit_streaks
 
 ROOT=bunker.ROOT
 ASSETS=bunker.OUT
@@ -36,6 +37,15 @@ def scene(name,data,h):
         body+=t(44,522,'MERRY CHRISTMAS' if target==today else f'{(target-today).days} DAYS TO CHRISTMAS',19,AMBER,True)
         body+=t(44,551,f'ASIA/COLOMBO / {today} / DAILY SNAPSHOT',12,MUTED)
         body+=t(44,601,'FAN-INSPIRED PERSONAL PORTFOLIO / NOT AN OFFICIAL GAME PROJECT',11,MUTED)
+
+        streak=snapshot_commit_streaks(data)
+        if streak:
+            body+=rect(824,22,326,118,'#09141C',4,.84)
+            body+=path('M824 22V140',AMBER,3)
+            body+=t(850,49,'COMMIT STREAK / DAILY OPS',13,ICE,True)
+            body+=t(850,94,f'{streak["current"]} DAYS',36,AMBER,True)
+            body+=t(850,121,f'PUBLIC COMMITS / BEST {streak["best"]} DAYS',11,MUTED)
+            body+=circle(1130,43,3,AMBER,'glow')
 
         body+=rect(0,0,1200,9,'#080D10')
     elif name=='01-dossier':

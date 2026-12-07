@@ -9,7 +9,7 @@ from textwrap import wrap
 from datetime import date,timedelta
 import base64,json,re
 from bunker_typography import outline_text
-from contribution_streak import snapshot_streaks
+from contribution_streak import snapshot_streaks, snapshot_commit_streaks
 
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'assets/frozen-bunker'
 WHITE,BLUE,AMBER,SUB='#EDF4F6','#9FCCD9','#E0B16A','#C0C9CD'
@@ -86,9 +86,10 @@ def text_layer(name,data,mobile=False):
             if mobile:lang=lang.replace('JavaScript','JS').replace('TypeScript','TS').replace('Jupyter Notebook','Notebook')
             b+=txt(x+(i%3)*(170 if mobile else 274),177+(i//3)*26,f'{lang} / {count}',13 if mobile else 17,WHITE)
         b+=txt(x,229,'Original public repo counts / not code percentages',12,SUB)
-        streak=snapshot_streaks(data)
+        commit_streak=snapshot_commit_streaks(data)
+        streak=commit_streak or snapshot_streaks(data)
         # Compact physical monitor readout; the calendar keeps its original size.
-        for i,(label,value) in enumerate([('CURRENT STREAK',streak['current']),('BEST IN CALENDAR',streak['best'])]):
+        for i,(label,value) in enumerate([('COMMIT STREAK' if commit_streak else 'CONTRIB. STREAK',streak['current']),('BEST / YEAR' if commit_streak else 'BEST IN CALENDAR',streak['best'])]):
             sx=x+i*(245 if mobile else 440)
             b+=txt(sx,262,label,12,BLUE,True)
             b+=txt(sx+112 if mobile else sx+173,263,f'{value} DAYS',24,AMBER,True)
@@ -99,7 +100,7 @@ def text_layer(name,data,mobile=False):
         for d in data['days']:
             n=(date.fromisoformat(d['date'])-start).days;cx=x+(n//7)*pitch;cy=311+(n%7)*(13 if mobile else 17)
             b+=f'<g><title>{d["date"]}: {d["count"]} contributions</title><rect x="{cx}" y="{cy}" width="{pitch-2}" height="{10 if mobile else 13}" rx="1" fill="{["#152832","#355462","#5B858C","#97B6AC","#D9E3CF"][d["level"]]}"/></g>'
-        b+=txt(x,443,'DAILY CONTRIBUTION STREAK / refreshed with the public calendar',11,SUB)
+        b+=txt(x,443,'PUBLIC AUTHORED COMMITS / DEFAULT BRANCHES / ASIA/COLOMBO' if commit_streak else 'DAILY CONTRIBUTION STREAK / refreshed with the public calendar',11,SUB)
         b+=txt(x,465,data['days'][0]['date']+' → '+data['days'][-1]['date']+' / one square = one day',12,SUB)
         b+=txt(x,490,'SNAPSHOT '+data['updated_at'][:16].replace('T',' ')+' UTC',11,SUB)
     elif name=='06-extraction':
