@@ -11,7 +11,7 @@
 </p>
 
 <!-- commit-streak:start -->
-**Current commit streak: 15 days · Best in the tracked year: 15 days.** 2026-11-23 → 2026-12-07 · Asia/Colombo · as of 2026-12-07. [Public authored commits](https://github.com/search?q=author%3AThisulHerath+is%3Apublic+author-date%3A2025-12-07..2026-12-08&type=commits) on default branches; refreshed daily.
+**Current commit streak: 15 days · Best in the tracked year: 15 days.** 2026-11-23 → 2026-12-07 · Asia/Colombo · as of 2026-12-08. [Public authored commits](https://github.com/search?q=author%3AThisulHerath+is%3Apublic+author-date%3A2025-12-08..2026-12-09&type=commits) on default branches; refreshed daily.
 <!-- commit-streak:end -->
 
 **Visual status:** environment-only edition. All vector operator figures have been removed. Static cinematic operator scenes are pending suitable artwork; [asset requirements](./design/cinematic-v2/README.md).
@@ -28,7 +28,7 @@
 **[Portfolio](https://portfolio-lemon-two-47.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/thisul/)** · **[Kaggle](https://kaggle.com/thisulherath)** · **[Email](mailto:thisulh@gmail.com)**
 
 <!-- countdown:start -->
-18 days until Christmas · Asia/Colombo · snapshot 2026-12-07.
+17 days until Christmas · Asia/Colombo · snapshot 2026-12-08.
 <!-- countdown:end -->
 
 ## The Research Station
@@ -89,9 +89,9 @@ Java foundations → Python and machine learning → Web and mobile development 
 Activity uses the public [GitHub calendar](https://github.com/ThisulHerath). The language chart counts original public repositories by primary language; it is not a percentage of code.
 
 <!-- telemetry:start -->
-**29 public repositories · 4 stars on original public repos · 9 followers · 494 contributions in the displayed calendar.** Snapshot: 2026-12-07 08:17 UTC.
+**29 public repositories · 4 stars on original public repos · 9 followers · 494 contributions in the displayed calendar.** Snapshot: 2026-12-08 06:15 UTC.
 
-**Current contribution streak: 18 days · Best in the displayed calendar: 18 days.** As of 2026-12-07 (Asia/Colombo). Today may still be in progress; contributions include more than commits.
+**Current contribution streak: 18 days · Best in the displayed calendar: 18 days.** As of 2026-12-08 (Asia/Colombo). Today may still be in progress; contributions include more than commits.
 <!-- telemetry:end -->
 
 ## Letters to the Research Station
