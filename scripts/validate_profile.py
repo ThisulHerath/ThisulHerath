@@ -66,6 +66,19 @@ def main():
         pass
     else:
         raise AssertionError('Partial commit search must not publish a false streak')
+    from profile_calendar import parse_calendar
+    from datetime import timedelta
+    fixture=[{'date':(date(2026,1,1)+timedelta(days=n)).isoformat(),
+              'contributionCount':9 if n==10 else 0,
+              'contributionLevel':'FIRST_QUARTILE' if n==10 else 'NONE'} for n in range(365)]
+    parsed=parse_calendar({'data':{'user':{'contributionsCollection':{'contributionCalendar':{'weeks':[{'contributionDays':fixture}]}}}}})
+    assert parsed[10]['count']==9 and len(parsed)==365
+    try:
+        parse_calendar({'errors':[{'message':'Access denied'}]})
+    except ValueError:
+        pass
+    else:
+        raise AssertionError('Calendar errors must not publish zero counts')
     data=json.loads((ROOT/'assets/stats/public-snapshot.json').read_text())
     days=data['days']
     assert len(set(d['date'] for d in days))==len(days)
@@ -80,11 +93,11 @@ def main():
         assert len(commit_days)==365 and len({d['date'] for d in commit_days})==365
         assert all(isinstance(d['count'],int) and d['count']>=0 for d in commit_days)
         assert sum(d['count'] for d in commit_days)==data['commits']['total_commits']
-        assert 'Current commit streak:' in readme
+        assert 'Current contribution streak:' in readme
         for name in ['00-surface','04-telemetry']:
             for suffix in ['', '-mobile']:
                 svg=(ROOT/'assets/frozen-bunker'/f'{name}{suffix}.svg').read_text()
-                assert 'COMMIT STREAK' in svg
+                assert ('CONTRIBUTION STREAK' if name=='00-surface' else 'CONTRIB. STREAK') in svg
     print(f'PASS: {len(local)} local paths; SVG, Python and workflow syntax; countdown boundaries; streak gaps and stale dates; authored commit timezone, SHA deduplication, pagination and partial-result rejection; {len(days)} real calendar days preserved.')
 
 

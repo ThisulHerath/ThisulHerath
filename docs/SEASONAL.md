@@ -1,3 +1,23 @@
+# Profile contribution streak
+
+The active hero, monitor and README use `snapshot_streaks(data)` and the same
+GitHub contribution calendar as the tile graph, rather than commit search.
+No commit-only count is substituted. Private counts appear only when GitHub
+makes them available to the viewer used for data collection.
+
+The workflow supports an optional repository Actions secret `PROFILE_TOKEN`
+containing a personal token for the profile owner, with access to the relevant
+private activity. Never put the token in source files or chat. It is used only
+for the aggregate GraphQL contributionCalendar request; the existing repository
+GITHUB_TOKEN continues to handle repository operations. Without PROFILE_TOKEN,
+the workflow uses GITHUB_TOKEN's visibility; local unauthenticated builds use
+the public profile calendar. Neither guarantees access to owner-only counts.
+Only dates, totals and intensity levels are saved, never private repo names.
+Query errors preserve the last snapshot instead of silently dropping to a
+less complete source. The date and data source remain visible in generated data.
+
+Older documentation below describes previous visual versions.
+
 # Tactical Christmas typography and streaks
 
 The opening banner and signals monitor show a separate **commit-only streak**.
