@@ -1,3 +1,20 @@
+## Private contribution authentication required
+
+The scheduled refresh now sets REQUIRE_PRIVATE_CALENDAR=1. It requires the
+PROFILE_TOKEN Actions repository secret and verifies the GraphQL viewer is
+ThisulHerath. A missing token, different account, or API failure stops the
+refresh before replacing the cached calendar. The repository GITHUB_TOKEN
+is no longer used as a substitute for owner authentication. Local public
+refreshes are still supported when the requirement is not enabled, and are
+marked calendar_visibility=public-only; owner snapshots are marked
+owner-authenticated. Token access and GitHub contribution visibility determine
+which private counts GitHub returns; no counts are invented or inferred.
+
+Configure the secret in repository Settings > Secrets and variables > Actions,
+using an account token with access to the relevant private repositories. Then
+run the profile telemetry workflow manually to refresh the artwork. Never paste
+the token into chat or commit it to the repository.
+
 # Profile contribution streak
 
 The active hero, monitor and README use `snapshot_streaks(data)` and the same

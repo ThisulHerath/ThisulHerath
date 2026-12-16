@@ -8,7 +8,7 @@ from urllib.request import Request, urlopen
 
 
 def authenticated_calendar(token):
-    query = '''query { user(login: "ThisulHerath") {
+    query = '''query { viewer { login } user(login: "ThisulHerath") {
       contributionsCollection { contributionCalendar { weeks {
         contributionDays { date contributionCount contributionLevel }
       } } }
@@ -19,6 +19,8 @@ def authenticated_calendar(token):
                  'User-Agent': 'Thisul-profile-calendar'}, method='POST')
     with urlopen(request, timeout=30) as response:
         result=json.load(response)
+    if result.get('data',{}).get('viewer',{}).get('login','').lower()!='thisulherath':
+        raise ValueError('PROFILE_TOKEN must authenticate as ThisulHerath to read owner-visible private contribution counts')
     return parse_calendar(result)
 
 

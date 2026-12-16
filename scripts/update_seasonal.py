@@ -50,6 +50,9 @@ class CalendarParser(HTMLParser):
 
 
 def fetch():
+    token=os.environ.get('PROFILE_TOKEN')
+    if os.environ.get('REQUIRE_PRIVATE_CALENDAR')=='1' and not token:
+        raise ValueError('Private contribution sync requires the PROFILE_TOKEN Actions secret for ThisulHerath. The repository GITHUB_TOKEN cannot supply owner-wide private activity. Previous snapshot preserved.')
     profile=get('users/ThisulHerath');repos=[];page=1
     while True:
         batch=get(f'users/ThisulHerath/repos?per_page=100&type=owner&page={page}')
@@ -61,13 +64,13 @@ def fetch():
     from collections import Counter
     original=[r for r in repos if not r['fork']]
     captured=datetime.now(timezone.utc)
-    token=os.environ.get("PROFILE_TOKEN") or os.environ.get("GITHUB_TOKEN")
     days=authenticated_calendar(token) if token else parser.days()
     return {'updated_at':captured.isoformat(),
             'sources':['https://api.github.com/users/ThisulHerath','https://api.github.com/users/ThisulHerath/repos','https://github.com/users/ThisulHerath/contributions'],
             'public_repositories':profile['public_repos'],'stars_original_repos':sum(r['stargazers_count'] for r in original),
             'followers':profile['followers'],'languages':dict(Counter(r['language'] for r in original if r['language'])),
-            'days':days,'calendar_source':'GitHub GraphQL contributionCalendar' if token else 'GitHub public profile calendar'}
+            'days':days,'calendar_source':'GitHub GraphQL contributionCalendar' if token else 'GitHub public profile calendar',
+            'calendar_visibility':'owner-authenticated' if token else 'public-only'}
 
 
 def countdown(today=None):
