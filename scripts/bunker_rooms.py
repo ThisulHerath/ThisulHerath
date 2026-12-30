@@ -10,6 +10,7 @@ from datetime import date,timedelta
 import base64,json,re
 from bunker_typography import outline_text
 from contribution_streak import snapshot_streaks
+from bunker_motion import STYLE as AMBIENT_STYLE, atmosphere
 
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'assets/frozen-bunker'
 WHITE,BLUE,AMBER,SUB='#EDF4F6','#9FCCD9','#E0B16A','#C0C9CD'
@@ -32,7 +33,7 @@ def title(number,heading,x=65,y=42):
     return txt(x,y,'MISSION '+number+' / FROZEN BUNKER',12,BLUE,True)+txt(x,y+39,heading,31,WHITE,True)
 
 
-STYLE='''<style>.signal{stroke-dasharray:4 14;animation:signal 8s linear infinite}.glow{animation:glow 8s ease-in-out infinite}.sweep{animation:sweep 16s ease-in-out infinite alternate}.steam{animation:steam 7s ease-out infinite}.warm{animation:glow 11s ease-in-out infinite}@keyframes signal{to{stroke-dashoffset:-108}}@keyframes glow{50%{opacity:.3}}@keyframes sweep{to{transform:translateX(18px)}}@keyframes steam{0%{opacity:0;transform:translateY(0)}35%{opacity:.4}100%{opacity:0;transform:translateY(-18px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}.steam{display:none}}</style>'''
+STYLE='''<style>.signal{stroke-dasharray:4 14;animation:signal 8s linear infinite}.glow{animation:glow 8s ease-in-out infinite}.sweep{animation:sweep 16s ease-in-out infinite alternate}.steam{animation:steam 7s ease-out infinite}.warm{animation:glow 11s ease-in-out infinite}@keyframes signal{to{stroke-dashoffset:-108}}@keyframes glow{0%,100%{opacity:1}50%{opacity:.65}}@keyframes sweep{to{transform:translateX(18px)}}@keyframes steam{0%{opacity:0;transform:translateY(0)}35%{opacity:.4}100%{opacity:0;transform:translateY(-18px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}.steam{display:none}}</style>'''
 
 
 def text_layer(name,data,mobile=False):
@@ -134,6 +135,7 @@ def generate():
             # Cables and grounded door-sill seams connect disparate camera views.
             body+=path(f'M19 0V{h}M25 0V{h}', '#627783',1)
             body+=f'<path d="M0 {h-3}Q{w*.3} {h-7} {w} {h-3}" fill="none" stroke="#22343E" stroke-width="6"/>'
+            body+=atmosphere(name,w,h)
             body+=text_layer(name,data,mobile)
             if name=='01-dossier':body+=f'<circle cx="{w-36}" cy="34" r="2" fill="#E0B16A" class="glow"/>'
             if name=='02-laboratories':
@@ -145,6 +147,7 @@ def generate():
             clipping=f'<rect width="{w}" height="{h}" rx="0"/>'
             if name=='07-ceasefire':clipping=f'<path d="M0 0H{w}V{h-22}Q{w} {h} {w-22} {h}H22Q0 {h} 0 {h-22}Z"/>'
             svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title desc"><title id="title">Frozen Bunker / {plate}</title><desc id="desc">A distinct original cinematic environment with real professional content. No procedural human figures. Full text and working links follow the facility.</desc><defs><linearGradient id="shade" x1="{x1}" x2="{x2}"><stop stop-color="#08111A" stop-opacity=".92"/><stop offset=".55" stop-color="#08111A" stop-opacity=".72"/><stop offset="1" stop-color="#08111A" stop-opacity=".08"/></linearGradient><clipPath id="frame">{clipping}</clipPath></defs>{STYLE}<g clip-path="url(#frame)">{body}</g></svg>'
+            svg=svg.replace(STYLE,STYLE+AMBIENT_STYLE)
             svg=outline_text(svg,w)
             dest=OUT/(name+('-mobile' if mobile else '')+'.svg')
             if not dest.exists() or dest.read_text(encoding='utf-8')!=svg:dest.write_text(svg,encoding='utf-8')

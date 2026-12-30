@@ -40,7 +40,7 @@ def circle(x,y,r,fill,cls=''):
 
 STYLE='''
 .glow{animation:glow 6s ease-in-out infinite}.steam{animation:steam 8s ease-out infinite}.beam{animation:beam 20s ease-in-out infinite alternate;transform-origin:900px 80px}.lights{animation:glow 7s ease-in-out infinite}.ornament{animation:sway 9s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center top}.signal{stroke-dasharray:4 12;animation:signal 6s linear infinite}.fox{animation:fox 22s ease-in-out infinite}.bear{animation:bear 24s ease-in-out infinite}.blink{animation:blink 8s infinite}.snow{animation:snow linear infinite}.footprints{animation:glow 12s ease-in-out infinite}.tree-light{animation:tree 14s ease-in-out infinite}
-@keyframes glow{50%{opacity:.35}}@keyframes steam{0%{opacity:0;transform:translateY(0)}30%{opacity:.35}100%{opacity:0;transform:translateY(-36px)}}@keyframes beam{to{transform:rotate(16deg)}}@keyframes sway{to{transform:rotate(8deg)}}@keyframes signal{to{stroke-dashoffset:-96}}@keyframes fox{0%,15%,100%{transform:translateX(0)}60%,70%{transform:translateX(115px)}}@keyframes bear{0%,10%,75%,100%{opacity:0}25%,55%{opacity:.7}}@keyframes blink{0%,40%,45%,100%{opacity:1}42%{opacity:.2}}@keyframes snow{to{transform:translate(10px,var(--fall))}}@keyframes tree{0%,100%{opacity:.2}60%,80%{opacity:1}}
+@keyframes glow{0%,100%{opacity:1}50%{opacity:.65}}@keyframes steam{0%{opacity:0;transform:translateY(0)}30%{opacity:.35}100%{opacity:0;transform:translateY(-36px)}}@keyframes beam{to{transform:rotate(16deg)}}@keyframes sway{to{transform:rotate(8deg)}}@keyframes signal{to{stroke-dashoffset:-96}}@keyframes fox{0%,15%,100%{transform:translateX(0)}60%,70%{transform:translateX(115px)}}@keyframes bear{0%,10%,75%,100%{opacity:0}25%,55%{opacity:.7}}@keyframes blink{0%,40%,45%,100%{opacity:1}42%{opacity:.2}}@keyframes snow{0%{transform:translate(0,0)}50%{transform:translate(10px,calc(var(--fall) / 2))}100%{transform:translate(0,var(--fall))}}@keyframes tree{0%,100%{opacity:.2}60%,80%{opacity:1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.snow,.beam,.steam,.car{display:none}}
 '''
 
@@ -82,8 +82,8 @@ def contents(name,data,h):
         b+=t(46,337,s,20,AMBER,True)+t(46,367,f'ASIA/COLOMBO · {today} · DAILY UPDATE',12,MUTED)
         rng=Random(10)
         for i in range(58):
-            x=rng.randrange(1200);y=rng.randrange(480);r=1+i%3*.6;dur=15+i%3*8
-            b+=f'<g class="snow" style="--fall:480px;animation-duration:{dur}s;animation-delay:-{i%15}s">'+circle(x,y,r,'#EDF7FF')+circle(x,y-480,r,'#EDF7FF')+'</g>'
+            x=rng.randrange(1200);y=rng.randrange(h);r=.7+i%3*.55;dur=24+i%4*7
+            b+=f'<g class="snow" style="--fall:{h}px;animation-duration:{dur}s;animation-delay:-{(i*7)%dur}s">'+circle(x,y,r,'#EDF7FF')+circle(x,y-h,r,'#EDF7FF')+'</g>'
         for i in range(7):b+=f'<ellipse cx="{720+i*29}" cy="{418+(i%2)*7}" rx="3" ry="5" fill="#8EADB9" class="footprints" style="animation-delay:-{i}s"/>'
     elif name=='01-dossier':
         b+=heading('−01','The operator dossier','IDENTITY / RESEARCH INTERESTS')
